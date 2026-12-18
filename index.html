@@ -1,47 +1,2507 @@
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EHA | Secondary & Tertiary Care</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Egypt Healthcare Authority — Secondary & Tertiary Care Administration. Document archive and administration workspace (prototype).">
+<title>Egypt Healthcare Authority | Secondary &amp; Tertiary Care Administration</title>
+<link rel="icon" href="assets/eha-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap">
 <style>
-:root{--navy:#123b59;--blue:#176b87;--teal:#1c9b91;--gold:#c9a64b;--bg:#f3f7fa;--ink:#203746;--muted:#718493;--line:#e3ebf0;--white:#fff;--shadow:0 12px 34px #183c5510}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;background:var(--navy);color:white;font-weight:600}button.secondary{background:#eaf2f6;color:var(--navy)}button.ghost{background:transparent;color:var(--navy);border:1px solid var(--line)}button.danger{background:#b84c4c}.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}.sidebar{background:linear-gradient(165deg,#103650,#145a70);color:#fff;padding:22px 16px;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 24px;border-bottom:1px solid #ffffff25}.logo{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#f0d88e;font-weight:800;font-size:18px}.brand strong{display:block;font-size:13px}.brand small{color:#c3d8e1}.nav{padding-top:18px;display:grid;gap:6px}.nav button{background:transparent;text-align:left;color:#d9e8ee;font-weight:500;padding:11px 12px;border-radius:9px}.nav button.active,.nav button:hover{background:#ffffff1c;color:#fff}.sidebar-foot{margin-top:auto;color:#c2d6df;font-size:11px;padding:16px 8px}.main{min-width:0}.topbar{height:72px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:5}.crumb{font-weight:700;color:var(--navy);font-size:16px}.top-actions{display:flex;align-items:center;gap:10px}.user-pill{display:flex;align-items:center;gap:9px;padding:7px 11px;border:1px solid var(--line);border-radius:30px}.avatar{width:30px;height:30px;border-radius:50%;background:#dceef0;color:#176b70;display:grid;place-items:center;font-weight:700}.content{padding:28px;max-width:1500px;margin:auto}.welcome{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:16px}.welcome h1{margin:0;color:var(--navy);font-size:25px}.welcome p{margin:5px 0 0;color:var(--muted)}.eyebrow{color:var(--teal);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:var(--shadow)}.metric{display:flex;justify-content:space-between;align-items:flex-start}.metric .num{font-size:29px;font-weight:750;color:var(--navy);margin-top:8px}.metric .label{color:var(--muted);font-size:12px}.metric-icon{width:38px;height:38px;border-radius:12px;background:#e9f5f5;color:var(--teal);display:grid;place-items:center;font-size:18px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:25px 0 13px;gap:12px}.section-head h2{margin:0;color:var(--navy);font-size:17px}.folder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.folder{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;color:var(--ink);border:1px solid var(--line);padding:15px;border-radius:13px;min-height:78px}.folder:hover{border-color:#9bc9ce;transform:translateY(-1px)}.folder-ico{width:40px;height:40px;border-radius:11px;background:#eef5f8;display:grid;place-items:center;font-size:20px}.folder b{display:block;color:var(--navy)}.folder small{color:var(--muted)}.panel{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:var(--shadow)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;padding:16px;border-bottom:1px solid var(--line);align-items:center}.toolbar input,.toolbar select,.field input,.field select,.field textarea{border:1px solid #dbe5eb;border-radius:9px;padding:10px 12px;background:white;color:var(--ink);min-width:0}.toolbar input{flex:1;min-width:190px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:13px 16px;border-bottom:1px solid #edf1f4}th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#fbfcfd}td{font-size:13px}.tag{display:inline-block;padding:4px 8px;border-radius:20px;background:#edf6f5;color:#14796f;font-size:11px;font-weight:700}.muted{color:var(--muted)}.empty{padding:38px;text-align:center;color:var(--muted)}.empty b{display:block;color:var(--navy);margin-bottom:5px}.page-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;gap:12px}.page-title h1{margin:0;color:var(--navy);font-size:23px}.page-title p{margin:4px 0;color:var(--muted)}.split{display:grid;grid-template-columns:280px 1fr;gap:16px}.tree{padding:13px}.tree button{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);font-weight:500;padding:9px;border-radius:8px}.tree button.selected,.tree button:hover{background:#eaf4f5;color:#126d72}.tree .sub{padding-left:22px;font-size:12px}.notice{border-left:3px solid var(--teal);padding:12px 14px;background:#f5faf9;border-radius:0 10px 10px 0;margin-bottom:10px}.notice b{color:var(--navy)}.notice small{display:block;color:var(--muted);margin-top:4px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field{display:grid;gap:6px}.field label{font-size:12px;color:var(--muted);font-weight:700}.field textarea{min-height:95px;resize:vertical}.field.full{grid-column:1/-1}.modal{position:fixed;inset:0;background:#0d253b77;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal.show{display:flex}.dialog{background:#fff;border-radius:16px;padding:22px;width:min(620px,100%);max-height:90vh;overflow:auto;box-shadow:0 25px 70px #0003}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.dialog-head h2{margin:0;color:var(--navy)}.close{background:#eef3f6;color:var(--navy);padding:6px 10px}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:17px}.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 20% 20%,#d7eceb,transparent 35%),linear-gradient(135deg,#eaf1f5,#f7fafb)}.login-card{width:min(440px,100%);background:white;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 25px 70px #173a5518}.login-brand{text-align:center;margin-bottom:22px}.login-brand .logo{margin:0 auto 12px;width:58px;height:58px;font-size:22px}.login-card h1{font-size:20px;color:var(--navy);margin:0}.login-card p{color:var(--muted);margin:5px 0 20px}.login-card .field{margin:13px 0}.login-card button{width:100%;margin-top:8px}.hint{font-size:11px;color:var(--muted);background:#f5f8fa;padding:10px;border-radius:9px;margin-top:14px}.toast{position:fixed;bottom:22px;right:22px;background:#173d55;color:white;padding:12px 17px;border-radius:10px;box-shadow:var(--shadow);z-index:30;display:none}.toast.show{display:block}.hidden{display:none!important}.ltr{direction:ltr}.rtl{text-align:right;direction:rtl}.rtl .nav button{text-align:right}.rtl th,.rtl td{text-align:right}.rtl .notice{border-left:0;border-right:3px solid var(--teal);border-radius:10px 0 0 10px}.rtl .folder{text-align:right}.danger-text{color:#b84c4c}.footer-note{font-size:11px;color:var(--muted);margin-top:18px}
-@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.folder-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.app{grid-template-columns:1fr}.sidebar{padding:12px}.brand{padding-bottom:12px}.nav{display:flex;overflow:auto;padding-top:10px}.nav button{white-space:nowrap}.sidebar-foot{display:none}.topbar{padding:0 14px}.content{padding:17px}.grid{grid-template-columns:repeat(2,1fr)}.folder-grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.welcome{align-items:flex-start;flex-direction:column}.form-grid{grid-template-columns:1fr}}
-</style></head>
-<body><div id="root"></div><div id="toast" class="toast"></div><div id="modal" class="modal"><div class="dialog"><div class="dialog-head"><h2 id="modalTitle"></h2><button class="close" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+/* ==========================================================================
+   EHA — Secondary & Tertiary Care Administration
+   Document archive & administration workspace (prototype)
+
+   Contents
+   1. Design tokens
+   2. Base & typography
+   3. App shell: sidebar, topbar, content
+   4. Buttons, cards, metrics, folders
+   5. Panels, tables, tags, forms
+   6. Modal, toast, empty states
+   7. Login screen
+   8. Settings & utility
+   9. Responsive, RTL, reduced motion
+   ========================================================================== */
+
+/* 1. Design tokens ------------------------------------------------------- */
+:root{
+  --navy-950:#082437;
+  --navy-900:#0c2f47;
+  --navy-800:#103a56;
+  --navy-700:#17516f;
+  --teal-700:#0b766f;
+  --teal-600:#0f9086;
+  --teal-500:#13a89c;
+  --teal-050:#e7f5f3;
+  --gold:#c9a64b;
+  --gold-050:#fbf6e8;
+  --danger:#b4443f;
+  --danger-050:#fdeeed;
+
+  --bg:#f2f6f9;
+  --surface:#ffffff;
+  --surface-2:#f8fbfc;
+  --ink:#17303f;
+  --ink-soft:#3d5769;
+  --muted:#6f8698;
+  --line:#e3ebf1;
+  --line-2:#d2e0e8;
+
+  --radius-lg:18px;
+  --radius:14px;
+  --radius-sm:10px;
+  --shadow-1:0 1px 2px rgba(12,47,71,.05), 0 10px 26px -18px rgba(12,47,71,.35);
+  --shadow-2:0 24px 60px -34px rgba(12,47,71,.45);
+  --shadow-3:0 30px 80px -40px rgba(12,47,71,.55);
+
+  --sidebar-w:272px;
+  --topbar-h:72px;
+  --font-latin:"Inter","Segoe UI",Tahoma,Arial,sans-serif;
+  --font-arabic:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* 2. Base & typography --------------------------------------------------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--ink);
+  font:15px/1.6 var(--font-latin);
+  background:
+    radial-gradient(1100px 560px at 88% -12%, #e3f1f0 0%, rgba(227,241,240,0) 62%),
+    radial-gradient(900px 520px at -5% 0%, #e8eff6 0%, rgba(232,239,246,0) 58%),
+    var(--bg);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+html[dir="rtl"] body{font-family:var(--font-arabic)}
+h1,h2,h3,h4{margin:0;color:var(--navy-900);line-height:1.28;letter-spacing:-.01em}
+p{margin:0}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font:inherit;color:inherit}
+a{color:var(--teal-700)}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--teal-600);outline-offset:2px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.hidden{display:none !important}
+.muted{color:var(--muted)}
+.strong{font-weight:650}
+.nowrap{white-space:nowrap}
+
+/* 3. App shell ----------------------------------------------------------- */
+.app{display:grid;grid-template-columns:var(--sidebar-w) minmax(0,1fr);min-height:100vh}
+
+.sidebar{
+  position:sticky;top:0;
+  align-self:start;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:22px 16px 18px;
+  color:#e7f0f5;
+  background:
+    radial-gradient(520px 240px at 100% 0%, rgba(19,168,156,.30), transparent 62%),
+    linear-gradient(168deg, #0b2d45 0%, #0d3a54 52%, #0f4459 100%);
+  border-inline-end:1px solid rgba(255,255,255,.06);
+  overflow-y:auto;
+}
+.brand{display:block;padding:2px 4px 18px;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand-text{margin-top:14px;min-width:0}
+.brand-text strong{display:block;font-size:13.5px;font-weight:650;color:#fff;line-height:1.4}
+.brand-text small{display:block;margin-top:3px;font-size:11.5px;color:#a9c7d6;line-height:1.45}
+
+/* Logo slot — the uploaded EHA image only, never a redrawn or recoloured mark.
+   The image keeps its own bytes and proportions (width:auto, no stretching);
+   the white rounded frame is styling so the logo's white background sits
+   cleanly on the navy sidebar. If assets/eha-logo.jpg is absent, .is-missing
+   shows a plain text fallback with the organisation name. */
+.logo-frame{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:14px;padding:8px;
+  box-shadow:0 12px 28px -20px rgba(0,0,0,.65);
+}
+.logo-img{display:block;width:auto;height:auto;max-width:100%;object-fit:contain}
+.logo-fallback{display:none;text-align:center;font-size:11px;line-height:1.4;font-weight:650;color:var(--navy-900)}
+.logo-brand{width:172px}
+.logo-brand .logo-img{width:100%;height:auto}
+.logo-aside{width:216px}
+.logo-aside .logo-img{width:100%;height:auto}
+.logo-card{width:138px;padding:0;border:0;box-shadow:none;margin:0 auto 18px}
+.logo-card .logo-img{width:100%;height:auto}
+.logo-frame.is-missing{background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.45);box-shadow:none;padding:12px}
+.logo-frame.is-missing .logo-img{display:none}
+.logo-frame.is-missing .logo-fallback{display:block;color:#dcebf1}
+.logo-card.is-missing{background:var(--surface-2);border:1px dashed var(--line-2);padding:12px}
+.logo-card.is-missing .logo-fallback{color:var(--navy-800)}
+
+.nav{display:grid;gap:4px;padding-top:16px}
+.nav-item{
+  position:relative;
+  display:flex;align-items:center;gap:11px;
+  padding:10px 12px;
+  border-radius:11px;
+  color:#c9dbe4;
+  font-size:13.5px;
+  font-weight:500;
+  text-align:start;
+  transition:background .18s var(--ease), color .18s var(--ease), transform .18s var(--ease);
+}
+.nav-item .nav-ico{width:18px;height:18px;flex:0 0 auto;opacity:.9}
+.nav-item:hover{background:rgba(255,255,255,.10);color:#fff;transform:translateX(1px)}
+html[dir="rtl"] .nav-item:hover{transform:translateX(-1px)}
+.nav-item.active{background:rgba(255,255,255,.14);color:#fff;font-weight:600}
+.nav-item.active::before{
+  content:"";position:absolute;inset-block:9px;inset-inline-start:-9px;width:3px;
+  border-radius:0 3px 3px 0;background:var(--teal-500);
+}
+.nav-sep{height:1px;margin:10px 6px;background:rgba(255,255,255,.10)}
+.nav-label{padding:6px 12px 2px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#89a9ba}
+
+.sidebar-foot{margin-top:auto;padding:14px 10px 2px;border-top:1px solid rgba(255,255,255,.10);font-size:11px;color:#9db9c8;line-height:1.55}
+.sidebar-foot .badge{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:3px 9px;margin-bottom:7px;border-radius:20px;
+  background:rgba(19,168,156,.18);color:#bfe9e3;font-size:10.5px;font-weight:600;
+}
+.sidebar-foot .badge i{width:6px;height:6px;border-radius:50%;background:var(--teal-500);display:inline-block}
+.sidebar-foot .mobile-signout{display:none;margin-bottom:10px}
+@media (max-width:1024px){.sidebar-foot .mobile-signout{display:inline-flex}}
+
+.main{min-width:0;display:flex;flex-direction:column}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;gap:14px;
+  min-height:var(--topbar-h);
+  padding:10px clamp(16px,2.4vw,32px);
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.crumb{min-width:0}
+.crumb .crumb-org{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.crumb h2{font-size:16px;font-weight:650;color:var(--navy-900);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-actions{display:flex;align-items:center;gap:9px;margin-inline-start:auto}
+.user-pill{display:flex;align-items:center;gap:9px;padding:6px 12px 6px 8px;border:1px solid var(--line);border-radius:999px;background:#fff}
+html[dir="rtl"] .user-pill{padding:6px 8px 6px 12px}
+.avatar{
+  width:32px;height:32px;flex:0 0 auto;border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(140deg,#d9efec,#e7f2f7);
+  color:var(--teal-700);font-weight:700;font-size:13px;
+}
+.user-pill b{display:block;font-size:12.5px;line-height:1.2;color:var(--navy-900)}
+.user-pill span{display:block;font-size:10.5px;color:var(--muted)}
+
+.content{padding:clamp(18px,2.4vw,32px);max-width:1520px;width:100%;margin:0 auto}
+.view-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:22px}
+.view-head h1{font-size:clamp(22px,2.1vw,27px)}
+.view-head p{margin-top:6px;color:var(--muted);font-size:13.5px;max-width:70ch}
+.eyebrow{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-700);margin-bottom:8px}
+.view-actions{display:flex;flex-wrap:wrap;gap:9px}
+
+/* view transition */
+.view-enter{animation:viewIn .34s var(--ease) both}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.stagger>*{animation:viewIn .42s var(--ease) both}
+.stagger>*:nth-child(2){animation-delay:.04s}
+.stagger>*:nth-child(3){animation-delay:.08s}
+.stagger>*:nth-child(4){animation-delay:.12s}
+
+/* 4. Buttons, cards, metrics, folders ------------------------------------ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:10px 16px;border-radius:11px;
+  background:linear-gradient(180deg,var(--navy-800),var(--navy-900));
+  color:#fff;font-size:13px;font-weight:600;
+  box-shadow:0 1px 2px rgba(8,36,55,.18), 0 10px 20px -14px rgba(8,36,55,.6);
+  transition:transform .16s var(--ease), box-shadow .16s var(--ease), background .16s var(--ease);
+  white-space:nowrap;
+}
+.btn:hover{transform:translateY(-1px);box-shadow:0 2px 4px rgba(8,36,55,.2), 0 14px 26px -14px rgba(8,36,55,.65)}
+.btn:active{transform:translateY(0)}
+.btn.teal{background:linear-gradient(180deg,var(--teal-600),var(--teal-700))}
+.btn.secondary{background:#eef4f7;color:var(--navy-800);box-shadow:none;border:1px solid var(--line)}
+.btn.secondary:hover{background:#e6eff4}
+.btn.ghost{background:transparent;color:var(--navy-800);box-shadow:none;border:1px solid var(--line)}
+.btn.ghost:hover{background:#f4f8fa}
+.btn.ghost.is-on{background:var(--teal-050);border-color:#b9ded9;color:var(--teal-700)}
+.btn.danger{background:var(--danger);color:#fff}
+.btn.sm{padding:7px 11px;border-radius:9px;font-size:12px}
+.btn.block{width:100%}
+.icon-btn{
+  display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  border:1px solid var(--line);background:#fff;color:var(--navy-800);
+  transition:background .16s var(--ease);
+}
+.icon-btn:hover{background:#f2f7fa}
+.icon-btn.sm{width:33px;height:33px;border-radius:9px;padding:0}
+.icon-btn.sm svg{width:15px;height:15px}
+.icon-btn.danger{color:var(--danger);border-color:#efd8d6}
+.icon-btn.danger:hover{background:var(--danger-050)}
+.icon-btn.starred{color:var(--gold);border-color:#eadfc0;background:var(--gold-050)}
+.menu-btn{display:none}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-1)}
+.grid-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.metric{
+  position:relative;overflow:hidden;
+  display:flex;justify-content:space-between;align-items:flex-start;gap:12px;
+  padding:19px 20px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-1);
+  transition:transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease);
+}
+.metric:hover{transform:translateY(-2px);box-shadow:var(--shadow-2);border-color:var(--line-2)}
+.metric .label{font-size:12px;color:var(--muted);font-weight:600}
+.metric .num{margin-top:9px;font-size:30px;font-weight:700;color:var(--navy-900);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.metric .hint{margin-top:8px;font-size:11px;color:var(--muted)}
+.metric-ico{
+  width:42px;height:42px;flex:0 0 auto;border-radius:13px;
+  display:grid;place-items:center;
+  background:var(--teal-050);color:var(--teal-700);
+}
+.metric-ico.gold{background:var(--gold-050);color:#9b7c25}
+.metric-ico.navy{background:#eaf1f6;color:var(--navy-700)}
+.metric-ico svg{width:20px;height:20px}
+
+.section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 13px}
+.section-head h2{font-size:16px;font-weight:650}
+.section-head .muted{font-size:12px}
+
+.folder-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.folder-card{
+  display:flex;align-items:center;gap:13px;
+  padding:15px 16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  text-align:start;
+  box-shadow:var(--shadow-1);
+  transition:transform .18s var(--ease), box-shadow .18s var(--ease), border-color .18s var(--ease);
+}
+.folder-card:hover{transform:translateY(-2px);border-color:#bcd7d6;box-shadow:var(--shadow-2)}
+.folder-ico{
+  width:42px;height:42px;flex:0 0 auto;border-radius:12px;
+  display:grid;place-items:center;
+  background:linear-gradient(160deg,#eaf5f4,#e8eff6);
+  color:var(--navy-700);
+}
+.folder-ico svg{width:21px;height:21px}
+.folder-card b{display:block;font-size:13px;font-weight:600;color:var(--navy-900);line-height:1.35}
+.folder-card small{display:block;margin-top:3px;font-size:11.5px;color:var(--muted)}
+
+.two-col{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin-top:6px}
+
+/* 5. Panels, tables, tags, forms ----------------------------------------- */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow-1);overflow:hidden}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.panel-head h3{font-size:14px;font-weight:650}
+.panel-body{padding:17px 18px}
+.panel-body.tight{padding:0}
+
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface-2)}
+.search-wrap{position:relative;flex:1 1 220px;min-width:180px}
+.search-wrap svg{position:absolute;inset-inline-start:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+.search-wrap input{padding-inline-start:36px}
+.input,.select,.textarea{
+  width:100%;padding:10px 12px;border:1px solid var(--line-2);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:13px;
+  transition:border-color .16s var(--ease), box-shadow .16s var(--ease);
+}
+.input:focus,.select:focus,.textarea:focus{outline:0;border-color:var(--teal-500);box-shadow:0 0 0 3px rgba(19,168,156,.14)}
+.select{appearance:none;padding-inline-end:34px;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236f8698' stroke-width='1.6'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px}
+html[dir="rtl"] .select{background-position:left 12px center}
+.select.slim{width:auto;min-width:132px}
+.textarea{min-height:96px;resize:vertical}
+
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:680px}
+th,td{text-align:start;padding:12px 15px;border-bottom:1px solid #edf2f5;vertical-align:middle}
+th:first-child,td:first-child{min-width:190px}
+th{
+  font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--muted);background:var(--surface-2);white-space:nowrap;
+}
+tbody tr{transition:background .14s var(--ease)}
+tbody tr:hover{background:#fafcfd}
+tbody tr:last-child td{border-bottom:0}
+td{font-size:13px}
+.cell-title{display:flex;align-items:center;gap:9px;font-weight:600;color:var(--navy-900)}
+.cell-title .doc-ico{width:16px;height:16px;color:var(--teal-700);flex:0 0 auto}
+.cell-sub{margin-top:2px;font-size:11.5px;color:var(--muted);font-weight:400}
+.row-actions{display:flex;gap:6px;flex-wrap:nowrap;align-items:center}
+.star{color:var(--gold)}
+
+.tag{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:20px;background:var(--teal-050);color:var(--teal-700);font-size:11px;font-weight:650;white-space:nowrap}
+.tag.gray{background:#eef2f5;color:var(--ink-soft)}
+.tag.gold{background:var(--gold-050);color:#8d7122}
+.tag.red{background:var(--danger-050);color:var(--danger)}
+.tag.navy{background:#eaf1f6;color:var(--navy-700)}
+
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{display:grid;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-size:11.5px;font-weight:650;color:var(--ink-soft);letter-spacing:.01em}
+.field .help{font-size:11px;color:var(--muted)}
+
+/* 6. Modal, toast, empty states ------------------------------------------ */
+.modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(8,36,55,.42);backdrop-filter:blur(3px)}
+.modal.show{display:flex;animation:fadeIn .18s var(--ease) both}
+.dialog{width:min(640px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow-3);animation:dialogIn .22s var(--ease) both}
+.dialog-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:18px}
+.dialog-head h2{font-size:18px}
+.dialog-foot{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}
+@keyframes dialogIn{from{opacity:0;transform:translateY(10px) scale(.99)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+.toast{
+  position:fixed;bottom:22px;inset-inline-end:22px;z-index:80;
+  max-width:min(380px,calc(100vw - 36px));
+  padding:12px 16px;border-radius:12px;
+  background:var(--navy-900);color:#fff;font-size:13px;
+  box-shadow:var(--shadow-3);
+  opacity:0;transform:translateY(10px);pointer-events:none;
+  transition:opacity .2s var(--ease), transform .2s var(--ease);
+}
+.toast.show{opacity:1;transform:none}
+.toast.error{background:var(--danger)}
+
+.empty{padding:44px 24px;text-align:center;color:var(--muted)}
+.empty .empty-ico{width:48px;height:48px;margin:0 auto 12px;border-radius:14px;display:grid;place-items:center;background:#f0f5f8;color:#8ba6b6}
+.empty b{display:block;color:var(--navy-900);font-size:14px;margin-bottom:5px}
+.empty p{font-size:12.5px;max-width:44ch;margin:0 auto}
+
+.notice{
+  display:flex;gap:12px;padding:14px 16px;border-radius:var(--radius);
+  background:var(--surface-2);border:1px solid var(--line);
+  border-inline-start:3px solid var(--teal-500);
+}
+.notice b{display:block;font-size:13px;color:var(--navy-900)}
+.notice p{margin-top:4px;font-size:12.5px;color:var(--ink-soft)}
+.notice small{display:block;margin-top:8px;font-size:11px;color:var(--muted)}
+
+.ann-list{display:grid;gap:11px}
+.ann-item{padding:15px 17px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;transition:border-color .16s var(--ease), box-shadow .16s var(--ease)}
+.ann-item:hover{border-color:var(--line-2);box-shadow:var(--shadow-1)}
+.ann-item .ann-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between}
+.ann-item h3{font-size:14px}
+.ann-item p{margin-top:7px;font-size:13px;color:var(--ink-soft);white-space:pre-wrap}
+.ann-meta{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:var(--muted)}
+
+/* breadcrumb */
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:12px;color:var(--muted);margin-bottom:14px}
+.breadcrumb button{color:var(--navy-700);font-weight:600;font-size:12px}
+.breadcrumb button:hover{color:var(--teal-700);text-decoration:underline}
+.breadcrumb .sep{opacity:.55}
+
+/* archive split */
+.split{display:grid;grid-template-columns:288px minmax(0,1fr);gap:16px;align-items:start}
+.tree{padding:10px;position:sticky;top:calc(var(--topbar-h) + 16px)}
+.tree-title{display:flex;align-items:center;justify-content:space-between;padding:8px 10px 10px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tree-group{display:grid;gap:2px}
+.tree-item{
+  display:flex;align-items:center;gap:9px;width:100%;
+  padding:8px 10px;border-radius:9px;
+  font-size:12.5px;font-weight:500;color:var(--ink-soft);text-align:start;
+  transition:background .15s var(--ease), color .15s var(--ease);
+}
+.tree-item svg{width:16px;height:16px;flex:0 0 auto;color:#8aa5b5}
+.tree-item:hover{background:#f1f7f8;color:var(--navy-800)}
+.tree-item.selected{background:var(--teal-050);color:var(--teal-700);font-weight:650}
+.tree-item.selected svg{color:var(--teal-700)}
+.tree-item .count{margin-inline-start:auto;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tree-sub{display:grid;gap:1px;margin:2px 0 6px;padding-inline-start:14px;border-inline-start:1px solid var(--line)}
+.tree-sub .tree-item{font-size:12px;padding:7px 9px;font-weight:450}
+.tree-lock{color:var(--gold);width:13px;height:13px}
+
+/* 7. Login screen -------------------------------------------------------- */
+.login{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.login-aside{
+  position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:clamp(28px,4vw,54px);
+  color:#eaf3f7;
+  background:
+    radial-gradient(700px 380px at 100% 0%, rgba(19,168,156,.34), transparent 60%),
+    radial-gradient(600px 400px at 0% 100%, rgba(201,166,75,.14), transparent 60%),
+    linear-gradient(160deg,#082437 0%,#0d3a54 58%,#104a5e 100%);
+}
+.login-aside .aside-logo{margin-bottom:26px}
+.login-aside h1{margin-top:auto;font-size:clamp(24px,2.6vw,34px);color:#fff;max-width:22ch}
+.login-aside p{margin-top:14px;max-width:40ch;font-size:14px;color:#b9d2de}
+.login-aside .aside-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;font-size:11.5px;color:#9fbdcc}
+.login-aside .aside-foot span{padding:4px 10px;border-radius:20px;background:rgba(255,255,255,.08)}
+
+.login-main{display:grid;place-items:center;padding:clamp(20px,4vw,44px);background:linear-gradient(180deg,#f7fafb,#eef4f8)}
+.login-card{width:min(430px,100%);background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3vw,34px);box-shadow:var(--shadow-3)}
+.login-card .eyebrow{margin-bottom:10px}
+.login-card h2{font-size:21px}
+.login-card .login-sub{margin:7px 0 22px;color:var(--muted);font-size:13px}
+.login-card .field{margin-bottom:14px}
+.login-card .btn{margin-top:6px}
+.login-lang{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;font-size:12px;color:var(--muted)}
+.demo-box{margin-top:20px;padding:13px 15px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);font-size:11.5px;color:var(--ink-soft);line-height:1.7}
+.demo-box b{display:block;margin-bottom:4px;color:var(--navy-900);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase}
+.demo-box code{background:#eaf1f5;padding:1px 6px;border-radius:5px;font-size:11.5px;direction:ltr;display:inline-block}
+.login-note{margin-top:16px;font-size:11px;color:var(--muted);text-align:center;line-height:1.6}
+
+/* 8. Settings & utility -------------------------------------------------- */
+.stack{display:grid;gap:16px}
+.kv{display:grid;grid-template-columns:190px minmax(0,1fr);gap:10px 18px;font-size:13px}
+.kv dt{color:var(--muted);font-size:12px}
+.kv dd{margin:0;color:var(--ink)}
+.list{display:grid;gap:9px;margin:0;padding-inline-start:18px;font-size:13px;color:var(--ink-soft)}
+.list li::marker{color:var(--teal-600)}
+.status-line{display:flex;align-items:center;gap:9px;font-size:13px}
+.status-dot{width:9px;height:9px;border-radius:50%;background:var(--muted);flex:0 0 auto}
+.status-dot.ok{background:var(--teal-500)}
+.status-dot.warn{background:var(--gold)}
+.footer-note{margin-top:22px;font-size:11px;color:var(--muted);text-align:center}
+.code-inline{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:#eef3f6;padding:2px 7px;border-radius:6px;direction:ltr;display:inline-block}
+
+/* 9. Responsive, RTL, reduced motion ------------------------------------- */
+@media (max-width:1180px){
+  .grid-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .folder-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .two-col{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:1024px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .menu-btn{display:grid}
+  .sidebar{
+    position:fixed;inset-block:0;inset-inline-start:0;z-index:50;
+    width:min(300px,86vw);height:100vh;
+    transform:translateX(-102%);
+    transition:transform .3s var(--ease);
+    box-shadow:var(--shadow-3);
+  }
+  html[dir="rtl"] .sidebar{transform:translateX(102%)}
+  .sidebar.open,html[dir="rtl"] .sidebar.open{transform:none}
+  .scrim{position:fixed;inset:0;z-index:45;background:rgba(8,36,55,.4);opacity:0;pointer-events:none;transition:opacity .25s var(--ease)}
+  .scrim.show{opacity:1;pointer-events:auto}
+  .split{grid-template-columns:minmax(0,1fr)}
+  .tree{position:static}
+  .login{grid-template-columns:minmax(0,1fr)}
+  .login-aside{display:none}
+}
+@media (max-width:720px){
+  :root{--topbar-h:64px}
+  .topbar{gap:8px;padding:8px 14px}
+  .crumb .crumb-org{display:none}
+  .crumb h2{font-size:14px}
+  .user-pill{padding:4px;border:0;background:transparent}
+  .user-pill div:last-child{display:none}
+  .top-actions .signout-btn{display:none}
+  .grid-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .metric{padding:15px}
+  .metric .num{font-size:24px}
+  .folder-grid{grid-template-columns:minmax(0,1fr)}
+  .form-grid{grid-template-columns:minmax(0,1fr)}
+  .view-head{align-items:flex-start;flex-direction:column}
+  .content{padding:16px 14px 26px}
+  .dialog{padding:18px;border-radius:16px}
+  .kv{grid-template-columns:minmax(0,1fr);gap:4px 0}
+  .kv dd{margin-bottom:8px}
+  .toast{inset-inline:14px;bottom:14px;max-width:none}
+}
+@media (max-width:360px){
+  .grid-metrics{grid-template-columns:minmax(0,1fr)}
+}
+
+/* RTL refinements (logical properties already cover most cases) */
+html[dir="rtl"] .nav-item.active::before{border-radius:3px 0 0 3px}
+html[dir="rtl"] .tree-sub{padding-inline-start:14px}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-delay:0ms !important;transition-duration:.001ms !important}
+}
+
+@media print{
+  .sidebar,.topbar,.view-actions,.toolbar,.row-actions{display:none !important}
+  .app{grid-template-columns:1fr}
+  body{background:#fff}
+  .panel,.card,.metric{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<div id="scrim" class="scrim" onclick="closeSidebar()"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="dialog">
+    <div class="dialog-head">
+      <h2 id="modalTitle"></h2>
+      <button class="icon-btn" id="modalClose" type="button" onclick="closeModal()" aria-label="Close">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<noscript>
+  <div style="max-width:560px;margin:60px auto;padding:24px;font-family:Tahoma,Arial,sans-serif;text-align:center">
+    <h1>JavaScript is required</h1>
+    <p>This workspace needs JavaScript enabled in your browser.</p>
+    <p dir="rtl" lang="ar">هذه المساحة تحتاج إلى تشغيل JavaScript في المتصفح.</p>
+  </div>
+</noscript>
 <script>
-const DB='eha_demo_v1';let state={user:null,lang:'en',page:'dashboard',folder:'',files:[],announcements:[],tasks:[],activity:[],users:[],favorites:[]};
-const mainFolders=[['doctor','Doctor Assignments','مأموريات أطباء','🩺'],['daily','Daily Data','البيانات اليومية','📅'],['ali','Ali Private Folder','فولدر علي','🔒'],['weekly','Weekly Data','البيانات الأسبوعية','📆'],['kpi','Monthly Performance Indicators','مؤشرات الأداء الشهرية','📊'],['monthly','Monthly Data','البيانات الشهرية','🗂️'],['members','Administration Members','أعضاء الإدارة','👥']];
-const doctors=['دكتور محمد عبدالهادي','دكتور أمير التلواني','دكتور مصطفى شعبان','دكتورة سالي عبدالرؤوف','دكتور محمد بدر','د. وائل عمران','د. السنافيري'];
-const members=['د. منصور','د. سمية','د. إلهام','د. مروة قطب','د. مروة طه','د. كيرلس','أ. كريم','د. أحمد الشيخ','د. شروق','د. سبع','أ. زينب','د. أحمد حامد','د. البلاط'];
-const daily=['تقارير المكتب الفني','تقرير العمليات','تقرير الوفيات','تقرير مدة الإقامة','انتظار العمليات اليومي','انتظار العيادات اليومي','بيان متابعة المستشفيات'];
-const dict={en:{dashboard:'Dashboard',archive:'Archive',instructions:'Instructions & Announcements',tasks:'Assignments & Tasks',members:'Administration Members',activity:'Activity Log',users:'User Management',settings:'Settings',welcome:'Welcome to the administration workspace',subtitle:'A unified space for documents, reports and daily coordination.',files:'Archived files',usersCount:'Registered users',notices:'Active announcements',tasksCount:'Open assignments',quick:'Quick access',recent:'Recent activity',upload:'Upload file',newFolder:'New folder',search:'Search archive...',all:'All folders',name:'Name',folder:'Folder',owner:'Owner',date:'Date added',type:'Type',actions:'Actions',open:'Open',download:'Download',delete:'Delete',star:'Favorite',noFiles:'No files here yet',noFilesSub:'Upload a document to start building this folder.',post:'New announcement',newTask:'Create assignment',title:'Title',details:'Details',audience:'Target audience',priority:'Priority',deadline:'Due date',status:'Status',save:'Save',cancel:'Cancel',high:'High',normal:'Normal',low:'Low',new:'New',progress:'In progress',complete:'Completed',login:'Sign in',email:'Email address',password:'Password',demo:'Demo access',signout:'Sign out',language:'العربية',private:'Private area',restricted:'This folder is restricted. Access is granted by the system administrator.',folderContents:'Folder contents',back:'Back to archive',admin:'System administrator',ownerOnly:'Owner access',local:'Local demo • Data stays in this browser',viewed:'Seen',notViewed:'Not seen',allMembers:'All members',addUser:'Add demo user',role:'Role',active:'Active',pending:'Pending approval',approve:'Approve',suspend:'Suspend',restore:'Restore',noAccess:'Access restricted',searchResults:'Search results',noResults:'No matching files found.',deleteConfirm:'Delete this file?',uploadHint:'Files are stored locally in this browser only. This is a demonstration, not a secure production archive.'},ar:{dashboard:'لوحة التحكم',archive:'الأرشيف',instructions:'التعليمات والإعلانات',tasks:'التكليفات والمهام',members:'أعضاء الإدارة',activity:'سجل النشاط',users:'إدارة المستخدمين',settings:'الإعدادات',welcome:'مرحبًا بك في مساحة عمل الإدارة',subtitle:'مساحة موحدة للمستندات والتقارير والتنسيق اليومي.',files:'الملفات المؤرشفة',usersCount:'المستخدمون المسجلون',notices:'الإعلانات النشطة',tasksCount:'التكليفات المفتوحة',quick:'الوصول السريع',recent:'أحدث الأنشطة',upload:'رفع ملف',newFolder:'مجلد جديد',search:'ابحث في الأرشيف...',all:'كل المجلدات',name:'الاسم',folder:'المجلد',owner:'المالك',date:'تاريخ الإضافة',type:'النوع',actions:'الإجراءات',open:'فتح',download:'تنزيل',delete:'حذف',star:'مهم',noFiles:'لا توجد ملفات هنا حتى الآن',noFilesSub:'ارفع مستندًا للبدء في استخدام هذا المجلد.',post:'إعلان جديد',newTask:'إنشاء تكليف',title:'العنوان',details:'التفاصيل',audience:'الفئة المستهدفة',priority:'الأولوية',deadline:'الموعد النهائي',status:'الحالة',save:'حفظ',cancel:'إلغاء',high:'عاجل',normal:'عادي',low:'منخفض',new:'جديد',progress:'جارٍ التنفيذ',complete:'مكتمل',login:'تسجيل الدخول',email:'البريد الإلكتروني',password:'كلمة المرور',demo:'دخول تجريبي',signout:'تسجيل الخروج',language:'English',private:'مساحة خاصة',restricted:'هذا المجلد محمي. يحدد مدير النظام صلاحية الوصول إليه.',folderContents:'محتويات المجلد',back:'العودة إلى الأرشيف',admin:'مدير النظام',ownerOnly:'صلاحية المالك',active:'نشط',pending:'بانتظار الموافقة',approve:'اعتماد',suspend:'إيقاف',restore:'إعادة تفعيل',noAccess:'الوصول غير مصرح',searchResults:'نتائج البحث',noResults:'لا توجد ملفات مطابقة.',deleteConfirm:'هل تريد حذف هذا الملف؟',uploadHint:'يتم حفظ الملفات محليًا في هذا المتصفح فقط. هذه نسخة تجريبية وليست أرشيفًا إنتاجيًا آمنًا.'}};
-function t(k){return (dict[state.lang]||dict.en)[k]||k}function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function load(){try{let x=JSON.parse(localStorage.getItem(DB)||'{}');Object.assign(state,x);state.user=null;state.files=state.files||[];state.users=state.users||[];state.announcements=state.announcements||[];state.tasks=state.tasks||[];state.activity=state.activity||[];}catch(e){}}function persist(){let x={lang:state.lang,files:state.files,users:state.users,announcements:state.announcements,tasks:state.tasks,activity:state.activity,favorites:state.favorites};localStorage.setItem(DB,JSON.stringify(x))}function toast(s){let e=document.getElementById('toast');e.textContent=s;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2600)}function log(action,detail){state.activity.unshift({action,detail,user:state.user?.name||'Demo',date:new Date().toLocaleString()});state.activity=state.activity.slice(0,100);persist()}
-function init(){load();renderLogin()}function renderLogin(){document.getElementById('root').innerHTML=`<div class="login"><div class="login-card"><div class="login-brand"><div class="logo">E</div><div class="eyebrow">Egypt Healthcare Authority</div><h1>Secondary & Tertiary Care Administration</h1><p>Document Archive & Administration Workspace</p></div><div class="field"><label>${t('email')}</label><input id="email" type="email" value="admin@eha.local"></div><div class="field"><label>${t('password')}</label><input id="password" type="password" value="demo123"></div><button onclick="login()">${t('login')}</button><div class="hint"><b>${t('demo')}:</b><br>admin@eha.local / demo123<br>member@eha.local / demo123<br><br>Demo accounts only. No real authentication or external connection.</div><div style="text-align:center;margin-top:14px"><button class="ghost" onclick="toggleLang()">${t('language')}</button></div></div></div>`}
-function login(){let email=document.getElementById('email').value.trim().toLowerCase();if(!email.includes('@'))return toast('Enter a valid email');let admin=email==='admin@eha.local';state.user={email,name:admin?'System Administrator':'Demo Member',role:admin?'admin':'member',approved:true};state.page='dashboard';log('Sign in',email);render()}
-function logout(){log('Sign out','');state.user=null;renderLogin()}function toggleLang(){state.lang=state.lang==='en'?'ar':'en';persist();if(state.user)render();else renderLogin()}
-function navItems(){return [['dashboard','▦',t('dashboard')],['archive','▣',t('archive')],['instructions','◉',t('instructions')],['tasks','✓',t('tasks')],['members','♧',t('members')],['activity','≋',t('activity')],...(state.user.role==='admin'?[['users','♙',t('users')],['settings','⚙',t('settings')]]:[]) ]}
-function render(){let rtl=state.lang==='ar';document.documentElement.lang=state.lang;document.documentElement.dir=rtl?'rtl':'ltr';let n=navItems();document.getElementById('root').innerHTML=`<div class="app ${rtl?'rtl':''}"><aside class="sidebar"><div class="brand"><div class="logo">E</div><div><strong>${rtl?'الهيئة العامة للرعاية الصحية':'Egypt Healthcare Authority'}</strong><small>${rtl?'إدارة الرعاية الثانوية والثالثية':'Secondary & Tertiary Care'}</small></div></div><nav class="nav">${n.map(([id,ico,label])=>`<button class="${state.page===id?'active':''}" onclick="go('${id}')">${ico} &nbsp; ${label}</button>`).join('')}</nav><div class="sidebar-foot">LOCAL DEMO ENVIRONMENT<br>Version 0.1 • Sample data only</div></aside><main class="main"><header class="topbar"><div class="crumb">${n.find(x=>x[0]===state.page)?.[2]||t('dashboard')}</div><div class="top-actions"><button class="ghost" onclick="toggleLang()">${t('language')}</button><div class="user-pill"><div class="avatar">${state.user.name[0]}</div><div><b>${esc(state.user.name)}</b><div class="muted" style="font-size:10px">${state.user.role==='admin'?t('admin'):t('ownerOnly')}</div></div></div><button class="secondary" onclick="logout()">${t('signout')}</button></div></header><section class="content" id="view"></section></main></div>`;renderPage()}
-function go(p){state.page=p;render()}function renderPage(){let v=document.getElementById('view');if(state.page==='dashboard')v.innerHTML=dashboard();else if(state.page==='archive'||state.page==='members')v.innerHTML=archivePage();else if(state.page==='instructions')v.innerHTML=announcementsPage();else if(state.page==='tasks')v.innerHTML=tasksPage();else if(state.page==='activity')v.innerHTML=activityPage();else if(state.page==='users')v.innerHTML=usersPage();else v.innerHTML=settingsPage()}
-function dashboard(){let open=state.tasks.filter(x=>x.status!=='Completed').length;return `<div class="welcome"><div><div class="eyebrow">EHA WORKSPACE</div><h1>${t('welcome')}</h1><p>${t('subtitle')}</p></div><button onclick="go('archive')">${t('archive')} →</button></div><div class="grid"><div class="card metric"><div><div class="label">${t('files')}</div><div class="num">${state.files.length}</div></div><div class="metric-icon">▤</div></div><div class="card metric"><div><div class="label">${t('usersCount')}</div><div class="num">${1+state.users.length}</div></div><div class="metric-icon">♙</div></div><div class="card metric"><div><div class="label">${t('notices')}</div><div class="num">${state.announcements.length}</div></div><div class="metric-icon">◉</div></div><div class="card metric"><div><div class="label">${t('tasksCount')}</div><div class="num">${open}</div></div><div class="metric-icon">✓</div></div></div><div class="section-head"><h2>${t('quick')}</h2></div><div class="folder-grid">${mainFolders.map(f=>`<button class="folder" onclick="openFolder('${f[0]}')"><span class="folder-ico">${f[3]}</span><span><b>${state.lang==='ar'?f[2]:f[1]}</b><small>${countFiles(f[0])} ${t('files')}</small></span></button>`).join('')}</div><div class="section-head"><h2>${t('recent')}</h2><button class="ghost" onclick="go('activity')">${t('activity')}</button></div><div class="panel">${state.activity.length?`<div class="table-wrap"><table><thead><tr><th>Activity</th><th>User</th><th>Date</th></tr></thead><tbody>${state.activity.slice(0,5).map(a=>`<tr><td>${esc(a.action)} — ${esc(a.detail)}</td><td>${esc(a.user)}</td><td>${esc(a.date)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><b>No activity yet</b>Start by exploring the archive or uploading a sample document.</div>`}</div><div class="footer-note">${t('local')}</div>`}
-function countFiles(folder){return state.files.filter(f=>f.folder===folder).length}function folderName(id){let f=mainFolders.find(x=>x[0]===id);return f?(state.lang==='ar'?f[2]:f[1]):id}
-function openFolder(id){state.folder=id;state.page='archive';render()}
-function subfolders(id){if(id==='doctor')return doctors.map((x,i)=>({id:'doctor_'+i,name:x,private:false}));if(id==='daily')return daily.map((x,i)=>({id:'daily_'+i,name:x,private:false}));if(id==='members')return members.map((x,i)=>({id:'member_'+i,name:x,private:true}));return []}
-function canOpenSub(s){if(!s.private||state.user.role==='admin')return true;return s.id==='member_6'&&state.user.role==='member';}
-function archivePage(){let selected=state.folder||'';let root=mainFolders.find(x=>x[0]===selected);let subs=root?subfolders(selected):[];let activeSub=state.activeSub||'';let current=activeSub||selected;let isPrivate=selected==='ali'||(subs.find(x=>x.id===activeSub)?.private);if(isPrivate&&state.user.role!=='admin'&&selected!=='members'&&state.user.role!=='owner')return `<div class="page-title"><div><h1>${t('noAccess')}</h1><p>${t('restricted')}</p></div><button class="secondary" onclick="state.folder='';state.activeSub='';renderPage()">${t('back')}</button></div>`;let files=state.files.filter(f=>f.folder===current);return `<div class="page-title"><div><h1>${selected?folderName(selected):t('archive')}</h1><p>${selected?(activeSub?esc(subs.find(s=>s.id===activeSub)?.name||activeSub):t('folderContents')):'Browse the administration archive and its shared folders.'}</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" onclick="state.folder='';state.activeSub='';renderPage()">${t('back')}</button><button onclick="uploadDialog()">＋ ${t('upload')}</button></div></div><div class="split"><div class="panel tree"><b style="display:block;padding:8px 9px;color:var(--navy)">${t('archive')}</b>${mainFolders.map(f=>`<button class="${selected===f[0]?'selected':''}" onclick="state.folder='${f[0]}';state.activeSub='';renderPage()">${f[3]} &nbsp; ${state.lang==='ar'?f[2]:f[1]}</button>${selected===f[0]?subs.map(s=>`<button class="sub ${activeSub===s.id?'selected':''}" onclick="openSub('${s.id}')">${s.private?'🔐':'📁'} ${esc(s.name)}</button>`).join(''):''}`).join('')}</div><div class="panel"><div class="toolbar"><input id="fileSearch" placeholder="${t('search')}" oninput="filterFiles()"><select id="fileType" onchange="filterFiles()"><option value="">${t('all')}</option><option>PDF</option><option>DOCX</option><option>XLSX</option><option>Image</option></select><button onclick="uploadDialog()">＋ ${t('upload')}</button></div><div id="fileRows">${fileTable(files)}</div></div></div><div class="footer-note">${t('uploadHint')}</div>`}
-function openSub(id){let s=subfolders(state.folder).find(x=>x.id===id);if(s?.private&&state.user.role!=='admin'&&id!=='member_6'){toast(t('noAccess'));return}state.activeSub=id;renderPage()}
-function fileTable(files){if(!files.length)return `<div class="empty"><b>${t('noFiles')}</b>${t('noFilesSub')}</div>`;return `<div class="table-wrap"><table><thead><tr><th>${t('name')}</th><th>${t('folder')}</th><th>${t('owner')}</th><th>${t('date')}</th><th>${t('type')}</th><th>${t('actions')}</th></tr></thead><tbody>${files.map(f=>`<tr><td>📄 ${esc(f.name)} ${f.star?'⭐':''}</td><td>${esc(f.folderLabel||f.folder)}</td><td>${esc(f.owner)}</td><td>${esc(f.date)}</td><td><span class="tag">${esc(f.type)}</span></td><td><button class="ghost" onclick="downloadFile('${f.id}')">${t('download')}</button> <button class="ghost" onclick="toggleStar('${f.id}')">☆</button> ${state.user.role==='admin'||f.ownerEmail===state.user.email?`<button class="ghost danger-text" onclick="deleteFile('${f.id}')">${t('delete')}</button>`:''}</td></tr>`).join('')}</tbody></table></div>`}
-function filterFiles(){let q=(document.getElementById('fileSearch')?.value||'').toLowerCase(),ty=document.getElementById('fileType')?.value||'',folder=state.activeSub||state.folder;let f=state.files.filter(x=>x.folder===folder&&x.name.toLowerCase().includes(q)&&(!ty||x.type===ty));document.getElementById('fileRows').innerHTML=fileTable(f)}
-function uploadDialog(){if(!state.folder){toast(state.lang==='ar'?'اختر مجلدًا أولًا':'Choose a folder first');return}let folder=state.activeSub||state.folder;showModal(t('upload'),`<div class="field"><label>Select files</label><input type="file" id="uploadFiles" multiple></div><p class="muted">${t('uploadHint')}</p><div class="actions"><button class="secondary" onclick="closeModal()">${t('cancel')}</button><button onclick="saveUploads('${folder}')">${t('upload')}</button></div>`)}
-function saveUploads(folder){let input=document.getElementById('uploadFiles');if(!input.files.length)return toast('Select at least one file');[...input.files].forEach(file=>{let reader=new FileReader();reader.onload=()=>{let ext=file.name.split('.').pop().toUpperCase();let type=ext==='PDF'?'PDF':['DOC','DOCX'].includes(ext)?'DOCX':['XLS','XLSX','CSV'].includes(ext)?'XLSX':'Image';state.files.unshift({id:crypto.randomUUID(),name:file.name,folder,folderLabel:folderName(state.folder),owner:state.user.name,ownerEmail:state.user.email,date:new Date().toLocaleDateString(),type,data:reader.result,star:false});persist();log('Upload',file.name);if(state.page==='archive')renderPage()};reader.readAsDataURL(file)});closeModal();toast('Files added to local demo archive')}
-function downloadFile(id){let f=state.files.find(x=>x.id===id);if(!f)return;let a=document.createElement('a');a.href=f.data;a.download=f.name;a.click();log('Download',f.name)}function deleteFile(id){let f=state.files.find(x=>x.id===id);if(!f)return;if(state.user.role!=='admin'&&f.ownerEmail!==state.user.email){toast('Deletion blocked and recorded');log('Blocked deletion attempt',f.name);return}if(!confirm(t('deleteConfirm')))return;state.files=state.files.filter(x=>x.id!==id);persist();log('Delete',f.name);renderPage()}function toggleStar(id){let f=state.files.find(x=>x.id===id);if(f){f.star=!f.star;persist();renderPage()}}
-function showModal(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').innerHTML=body;document.getElementById('modal').classList.add('show')}function closeModal(){document.getElementById('modal').classList.remove('show')}
-function announcementsPage(){return `<div class="page-title"><div><h1>${t('instructions')}</h1><p>Central communication board for management notices and instructions.</p></div>${state.user.role==='admin'?`<button onclick="announcementDialog()">＋ ${t('post')}</button>`:''}</div><div class="panel" style="padding:17px">${state.announcements.length?state.announcements.map(a=>`<div class="notice"><b>${esc(a.title)}</b><div>${esc(a.details)}</div><small>${esc(a.priority)} • ${esc(a.audience)} • ${esc(a.date)} • ${esc(a.author)}</small></div>`).join(''):`<div class="empty"><b>No announcements published</b>New instructions and notices will appear here.</div>`}</div>`}
-function announcementDialog(){showModal(t('post'),`<div class="form-grid"><div class="field full"><label>${t('title')}</label><input id="aTitle"></div><div class="field full"><label>${t('details')}</label><textarea id="aDetails"></textarea></div><div class="field"><label>${t('priority')}</label><select id="aPriority"><option>${t('normal')}</option><option>${t('high')}</option><option>${t('low')}</option></select></div><div class="field"><label>${t('audience')}</label><select id="aAudience"><option>${t('allMembers')}</option>${members.map(m=>`<option>${m}</option>`).join('')}</select></div></div><div class="actions"><button class="secondary" onclick="closeModal()">${t('cancel')}</button><button onclick="saveAnnouncement()">${t('save')}</button></div>`)}function saveAnnouncement(){let title=document.getElementById('aTitle').value.trim(),details=document.getElementById('aDetails').value.trim();if(!title||!details)return toast('Complete title and details');state.announcements.unshift({title,details,priority:document.getElementById('aPriority').value,audience:document.getElementById('aAudience').value,date:new Date().toLocaleString(),author:state.user.name});persist();log('Publish announcement',title);closeModal();renderPage()}
-function tasksPage(){return `<div class="page-title"><div><h1>${t('tasks')}</h1><p>Assign work, track status and monitor due dates.</p></div>${state.user.role==='admin'?`<button onclick="taskDialog()">＋ ${t('newTask')}</button>`:''}</div><div class="panel">${state.tasks.length?`<div class="table-wrap"><table><thead><tr><th>${t('title')}</th><th>${t('audience')}</th><th>${t('deadline')}</th><th>${t('priority')}</th><th>${t('status')}</th></tr></thead><tbody>${state.tasks.map(x=>`<tr><td><b>${esc(x.title)}</b><div class="muted">${esc(x.details)}</div></td><td>${esc(x.audience)}</td><td>${esc(x.deadline||'—')}</td><td>${esc(x.priority)}</td><td><select onchange="updateTask('${x.id}',this.value)"><option ${x.status==='New'?'selected':''}>New</option><option ${x.status==='In progress'?'selected':''}>In progress</option><option ${x.status==='Completed'?'selected':''}>Completed</option></select></td></tr>`).join('')}</tbody></table></div>`:`<div class="empty"><b>No assignments yet</b>Created assignments will be listed here.</div>`}</div>`}
-function taskDialog(){showModal(t('newTask'),`<div class="form-grid"><div class="field full"><label>${t('title')}</label><input id="tTitle"></div><div class="field full"><label>${t('details')}</label><textarea id="tDetails"></textarea></div><div class="field"><label>${t('audience')}</label><select id="tAudience"><option>${t('allMembers')}</option>${members.map(m=>`<option>${m}</option>`).join('')}</select></div><div class="field"><label>${t('deadline')}</label><input type="date" id="tDeadline"></div><div class="field"><label>${t('priority')}</label><select id="tPriority"><option>${t('normal')}</option><option>${t('high')}</option><option>${t('low')}</option></select></div></div><div class="actions"><button class="secondary" onclick="closeModal()">${t('cancel')}</button><button onclick="saveTask()">${t('save')}</button></div>`)}function saveTask(){let title=document.getElementById('tTitle').value.trim();if(!title)return toast('Enter a title');state.tasks.unshift({id:crypto.randomUUID(),title,details:document.getElementById('tDetails').value,audience:document.getElementById('tAudience').value,deadline:document.getElementById('tDeadline').value,priority:document.getElementById('tPriority').value,status:'New'});persist();log('Create assignment',title);closeModal();renderPage()}function updateTask(id,status){let x=state.tasks.find(t=>t.id===id);if(x){x.status=status;persist();log('Update assignment',x.title+' → '+status);toast('Status updated')}}
-function activityPage(){return `<div class="page-title"><div><h1>${t('activity')}</h1><p>Recorded actions in this browser-based demonstration.</p></div></div><div class="panel">${state.activity.length?`<div class="table-wrap"><table><thead><tr><th>Action</th><th>Details</th><th>User</th><th>Date</th></tr></thead><tbody>${state.activity.map(a=>`<tr><td>${esc(a.action)}</td><td>${esc(a.detail)}</td><td>${esc(a.user)}</td><td>${esc(a.date)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="empty">No activity recorded.</div>`}</div>`}
-function usersPage(){return `<div class="page-title"><div><h1>${t('users')}</h1><p>Demonstration accounts and approval states.</p></div><button onclick="userDialog()">＋ ${t('addUser')}</button></div><div class="panel"><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>${t('role')}</th><th>${t('status')}</th><th>${t('actions')}</th></tr></thead><tbody><tr><td>System Administrator</td><td>admin@eha.local</td><td>Admin</td><td><span class="tag">${t('active')}</span></td><td>Protected</td></tr>${state.users.map((u,i)=>`<tr><td>${esc(u.name)}</td><td>${esc(u.email)}</td><td>${esc(u.role)}</td><td>${u.active?t('active'):t('pending')}</td><td><button class="ghost" onclick="toggleUser(${i})">${u.active?t('suspend'):t('restore')}</button></td></tr>`).join('')}</tbody></table></div></div>`}
-function userDialog(){showModal(t('addUser'),`<div class="form-grid"><div class="field"><label>Name</label><input id="uName"></div><div class="field"><label>${t('email')}</label><input id="uEmail" type="email"></div><div class="field"><label>${t('role')}</label><select id="uRole"><option>Member</option><option>Manager</option></select></div></div><div class="actions"><button class="secondary" onclick="closeModal()">${t('cancel')}</button><button onclick="saveUser()">${t('save')}</button></div>`)}function saveUser(){let name=document.getElementById('uName').value.trim(),email=document.getElementById('uEmail').value.trim();if(!name||!email.includes('@'))return toast('Enter a name and valid email');state.users.push({name,email,role:document.getElementById('uRole').value,active:false});persist();log('Create demo user',email);closeModal();renderPage()}function toggleUser(i){state.users[i].active=!state.users[i].active;persist();log(state.users[i].active?'Activate user':'Suspend user',state.users[i].email);renderPage()}
-function settingsPage(){return `<div class="page-title"><div><h1>${t('settings')}</h1><p>Prototype information and local data controls.</p></div></div><div class="card"><h3 style="margin-top:0;color:var(--navy)">Local demonstration environment</h3><p>${t('uploadHint')}</p><p><b>Storage:</b> Browser localStorage. Files and demo records remain in this browser profile.</p><p><b>Reset:</b> clears all demo data saved by this prototype.</p><button class="danger" onclick="resetDemo()">Reset demo data</button></div><div class="card" style="margin-top:15px"><h3 style="margin-top:0;color:var(--navy)">Important limitations</h3><ul><li>Demo sign-in is not real authentication.</li><li>Access rules are illustrative and are not security boundaries.</li><li>Data is stored on this device and is not synchronized to other computers.</li><li>Do not upload real or confidential healthcare/government documents.</li><li>A production version requires server-side authorization, encrypted storage, backups and institutional approval.</li></ul></div>`}function resetDemo(){if(!confirm('Clear all prototype data from this browser?'))return;localStorage.removeItem(DB);state.files=[];state.users=[];state.announcements=[];state.tasks=[];state.activity=[];state.favorites=[];toast('Demo data cleared');render()}
-load();init();
-</script></body></html>
+/* ==========================================================================
+   EHA — Secondary & Tertiary Care Administration
+   Document archive & administration workspace — prototype
+
+   This file is organised in sections:
+     1. Configuration and reference data
+     2. Icon set
+     3. Interface text (English / Arabic)
+     4. Application state, storage and small helpers
+     5. App shell (sidebar, topbar, view container)
+     6. Login screen
+     7. Dashboard
+     8. Archive, folder tree and file table
+     9. Favorites
+    10. Instructions & announcements
+    11. Assignments & tasks
+    12. Activity log
+    13. User management
+    14. Settings
+    15. Dialogs, uploads and file actions
+    16. Startup
+   ========================================================================== */
+'use strict';
+
+/* 1. Configuration and reference data ------------------------------------- */
+
+/* Storage key kept from the first version so documents already saved in a
+   browser continue to appear after this update. */
+const DB_KEY = 'eha_demo_v1';
+
+/* The uploaded organisation logo. A relative path so the app works from a
+   GitHub Pages repository subpath as well as from a local folder. */
+const LOGO_SRC = 'assets/eha-logo.jpg';
+const APP_VERSION = '1.0';
+
+/* Root archive folders — existing ids and names preserved. */
+const ROOT_FOLDERS = [
+  { id: 'doctor',  icon: 'stethoscope', en: 'Doctor Assignments',             ar: 'مأموريات أطباء' },
+  { id: 'daily',   icon: 'calendar',    en: 'Daily Data',                     ar: 'البيانات اليومية' },
+  { id: 'ali',     icon: 'lock',        en: 'Ali Private Folder',             ar: 'فولدر علي', private: true },
+  { id: 'weekly',  icon: 'calendar',    en: 'Weekly Data',                    ar: 'البيانات الأسبوعية' },
+  { id: 'kpi',     icon: 'chart',       en: 'Monthly Performance Indicators', ar: 'مؤشرات الأداء الشهرية' },
+  { id: 'monthly', icon: 'archive',     en: 'Monthly Data',                   ar: 'البيانات الشهرية' },
+  { id: 'members', icon: 'users',       en: 'Administration Members',         ar: 'أعضاء الإدارة' }
+];
+
+/* Personal names stay in Arabic in both interface languages. */
+const DOCTORS = [
+  'دكتور محمد عبدالهادي',
+  'دكتور أمير التلواني',
+  'دكتور مصطفى شعبان',
+  'دكتورة سالي عبدالرؤوف',
+  'دكتور محمد بدر',
+  'د. وائل عمران',
+  'د. السنافيري'
+];
+
+const MEMBERS = [
+  'د. منصور',
+  'د. سمية',
+  'د. إلهام',
+  'د. مروة قطب',
+  'د. مروة طه',
+  'د. كيرلس',
+  'أ. كريم',
+  'د. أحمد الشيخ',
+  'د. شروق',
+  'د. سبع',
+  'أ. زينب',
+  'د. أحمد حامد',
+  'د. البلاط'
+];
+
+/* Daily Data subfolders. Arabic names are the approved ones; the English
+   label is only used when the interface language is English. */
+const DAILY_SUBFOLDERS = [
+  { ar: 'تقارير المكتب الفني',       en: 'Technical Office Reports' },
+  { ar: 'تقرير العمليات',            en: 'Operations Report' },
+  { ar: 'تقرير الوفيات',             en: 'Mortality Report' },
+  { ar: 'تقرير مدة الإقامة',         en: 'Length of Stay Report' },
+  { ar: 'انتظار العمليات اليومي',    en: 'Daily Operations Waiting List' },
+  { ar: 'انتظار العيادات اليومي',    en: 'Daily Clinics Waiting List' },
+  { ar: 'بيان متابعة المستشفيات',    en: 'Hospital Follow-up Statement' }
+];
+
+/* Member subfolder that the demo member account may open (existing rule). */
+const MEMBER_OPEN_INDEX = 6;
+
+/* 2. Icon set ------------------------------------------------------------- */
+const ICONS = {
+  dashboard: '<rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/>',
+  archive: '<path d="m12 3.4 8.4 4.2-8.4 4.2L3.6 7.6z"/><path d="m3.6 12 8.4 4.2 8.4-4.2"/><path d="m3.6 16.4 8.4 4.2 8.4-4.2"/>',
+  star: '<path d="m12 3.6 2.6 5.4 5.9.85-4.3 4.1 1.05 5.85L12 17l-5.25 2.8L7.8 13.95 3.5 9.85l5.9-.85z"/>',
+  megaphone: '<path d="M3.2 10.6v2.4a1.2 1.2 0 0 0 1.2 1.2h2L11 18.6V5.4L6.4 9.4h-2a1.2 1.2 0 0 0-1.2 1.2z"/><path d="M15 8.4a4.4 4.4 0 0 1 0 7.2"/><path d="M18 5.4a8.4 8.4 0 0 1 0 13.2"/>',
+  tasks: '<path d="M9.5 5.5h11M9.5 12h11M9.5 18.5h11"/><path d="m3.4 5.6 1.7 1.7 2.6-3"/><path d="m3.4 12.1 1.7 1.7 2.6-3"/><path d="m3.4 18.6 1.7 1.7 2.6-3"/>',
+  users: '<circle cx="9" cy="8" r="3.3"/><path d="M2.6 20a6.4 6.4 0 0 1 12.8 0"/><path d="M16.8 5.3a3.3 3.3 0 0 1 0 5.4"/><path d="M18.6 20a6.5 6.5 0 0 0-2.1-4.7"/>',
+  activity: '<path d="M3 12.4h3.8l2.5-6.4 4 12.6 2.4-6.2H21"/>',
+  userCog: '<circle cx="10" cy="8" r="3.2"/><path d="M3.2 20a6.9 6.9 0 0 1 11.4-5.3"/><circle cx="18" cy="17.2" r="2.6"/><path d="M18 13.4v1.2M18 19.8v1.2M20.8 17.2h-1.2M16.4 17.2h-1.2"/>',
+  settings: '<circle cx="12" cy="12" r="3"/><path d="M19.2 14.6a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.56-1.1 1.7 1.7 0 0 0-.34-1.88l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.56 1.03z"/>',
+  search: '<circle cx="11" cy="11" r="6.8"/><path d="m20 20-3.6-3.6"/>',
+  folder: '<path d="M3.2 7.4a2 2 0 0 1 2-2h3.9l2 2.5h7.7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5.2a2 2 0 0 1-2-2z"/>',
+  folderLock: '<path d="M3.2 7.4a2 2 0 0 1 2-2h3.9l2 2.5h7.7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5.2a2 2 0 0 1-2-2z"/><rect x="9.6" y="12.2" width="5" height="4" rx="1"/>',
+  doc: '<path d="M6.5 3h6.8l4.2 4.2V21H6.5z"/><path d="M13.3 3v4.2h4.2"/><path d="M9.4 13h5.2M9.4 16.6h5.2"/>',
+  download: '<path d="M12 4v11"/><path d="m7.6 11.2 4.4 4.4 4.4-4.4"/><path d="M4.4 20h15.2"/>',
+  upload: '<path d="M12 16.4V5"/><path d="m7.6 9.2 4.4-4.4 4.4 4.4"/><path d="M4.4 15.4V18a2 2 0 0 0 2 2h11.2a2 2 0 0 0 2-2v-2.6"/>',
+  trash: '<path d="M4 6.8h16"/><path d="M9.2 6.8V4.4h5.6v2.4"/><path d="m6.2 6.8 1 13.2h9.6l1-13.2"/>',
+  plus: '<path d="M12 5.2v13.6M5.2 12h13.6"/>',
+  close: '<path d="M6.4 6.4 17.6 17.6M17.6 6.4 6.4 17.6"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  calendar: '<rect x="3.4" y="5.2" width="17.2" height="15.4" rx="2"/><path d="M3.4 10.2h17.2M8.2 3.2v4M15.8 3.2v4"/>',
+  chart: '<path d="M4 4.4V20h16"/><rect x="7.6" y="12" width="3.2" height="5.2" rx=".8"/><rect x="13.2" y="8.4" width="3.2" height="8.8" rx=".8"/>',
+  stethoscope: '<path d="M6 4v5.2a4 4 0 0 0 8 0V4"/><path d="M10 13.2V16a4 4 0 0 0 8 0v-2.2"/><circle cx="18" cy="11.4" r="2.2"/>',
+  lock: '<rect x="5" y="10.2" width="14" height="10" rx="2"/><path d="M8.4 10.2V7.6a3.6 3.6 0 0 1 7.2 0v2.6"/>',
+  globe: '<circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.6 2.7 3.8 5.5 3.8 8.6S14.6 18 12 20.6C9.4 18 8.2 15.1 8.2 12S9.4 6.1 12 3.4z"/>',
+  check: '<path d="m5 12.6 4.6 4.6L19 7.4"/>',
+  logout: '<path d="M14.4 5H18a1.4 1.4 0 0 1 1.4 1.4v11.2A1.4 1.4 0 0 1 18 19h-3.6"/><path d="m9.4 8.2-4 3.8 4 3.8"/><path d="M5.6 12h9"/>',
+  clock: '<circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.2 2"/>',
+  building: '<path d="M4.4 20.6V6a1.4 1.4 0 0 1 1.4-1.4h8.4A1.4 1.4 0 0 1 15.6 6v14.6"/><path d="M15.6 10.4h3a1.4 1.4 0 0 1 1.4 1.4v8.8"/><path d="M9 8.4v3.2M7.4 10h3.2"/><path d="M8.2 20.6v-4h3.2v4"/>',
+  filter: '<path d="M4 6.2h16l-6.2 7.2V20l-3.6 1.6v-8.2z"/>',
+  shield: '<path d="M12 3.4 5 6.2v5.4c0 4.4 2.9 7.6 7 9 4.1-1.4 7-4.6 7-9V6.2z"/><path d="m9 12 2.2 2.2L15.4 10"/>'
+};
+
+function icon(name, cls) {
+  const body = ICONS[name] || ICONS.doc;
+  return '<svg class="' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+         'stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + '</svg>';
+}
+
+/* 3. Interface text ------------------------------------------------------- */
+const DICT = {
+  en: {
+    orgName: 'Egypt Healthcare Authority',
+    orgUnit: 'Secondary & Tertiary Care Administration',
+    appName: 'Administration workspace',
+    mainNav: 'Main navigation',
+    workspaceGroup: 'Workspace',
+    adminGroup: 'Administration',
+
+    navDashboard: 'Dashboard',
+    navArchive: 'Archive',
+    navFavorites: 'Favorites',
+    navInstructions: 'Instructions & announcements',
+    navInstructionsShort: 'Instructions',
+    navTasks: 'Assignments & tasks',
+    navMembers: 'Administration members',
+    navActivity: 'Activity log',
+    navUsers: 'User management',
+    navSettings: 'Settings',
+
+    signIn: 'Sign in',
+    signOut: 'Sign out',
+    language: 'العربية',
+    languageTitle: 'Switch to Arabic',
+    languageLabel: 'Language',
+    email: 'Email address',
+    password: 'Password',
+    loginEyebrow: 'Document archive & workflow',
+    loginTitle: 'Sign in to the administration workspace',
+    loginSubtitle: 'A single place for reports, documents, announcements and daily follow-up.',
+    demoAccounts: 'Demo accounts',
+    demoNote: 'Demo sign-in only: there is no real authentication, no server and no external connection.',
+    loginNote: 'Prototype for presentation. Do not enter real or confidential documents.',
+    invalidEmail: 'Enter a valid email address',
+    roleAdmin: 'System administrator',
+    roleMember: 'Member',
+    adminName: 'System administrator',
+    memberName: 'Demo member',
+    ownerAccess: 'Owner access',
+
+    welcome: 'Welcome back',
+    welcomeSub: 'A unified space for documents, reports and daily coordination.',
+    openArchive: 'Open archive',
+    metricFiles: 'Archived files',
+    metricUsers: 'Registered users',
+    metricNotices: 'Active announcements',
+    metricTasks: 'Open assignments',
+    quickAccess: 'Quick access',
+    recentActivity: 'Recent activity',
+    latestNotices: 'Latest announcements',
+    openAssignments: 'Open assignments',
+    viewAll: 'View all',
+    folderCount: 'folders',
+    fileCount: 'files',
+    noActivityYet: 'No activity yet',
+    noActivityYetSub: 'Sign-in, uploads and changes are recorded here.',
+    noNoticesYet: 'No announcements yet',
+    noNoticesYetSub: 'Management notices and instructions will appear here.',
+    noTasksYet: 'No open assignments',
+    noTasksYetSub: 'Assignments created by the administrator appear here.',
+    today: 'Today',
+
+    archive: 'Archive',
+    archiveSub: 'Browse the administration archive and its shared folders.',
+    folderContents: 'Folder contents',
+    subfolderContents: 'Subfolder contents',
+    breadcrumbRoot: 'Archive',
+    search: 'Search archive…',
+    searchAll: 'Search every folder…',
+    allTypes: 'All types',
+    scopeFolder: 'This folder',
+    scopeAll: 'All folders',
+    starredOnly: 'Starred only',
+    upload: 'Upload file',
+    uploadTitle: 'Upload files',
+    selectFiles: 'Select files',
+    chooseFolderFirst: 'Choose a folder first',
+    selectAtLeastOne: 'Select at least one file',
+    filesAdded: 'Files added to the local demo archive',
+    uploadHint: 'Files are stored in this browser only. This is a demonstration, not a secure production archive.',
+    largeFile: 'is larger than 2 MB and may not fit in browser storage',
+    storageFull: 'Browser storage is full. Remove some files or reset the demo data.',
+    name: 'Name',
+    folder: 'Folder',
+    owner: 'Owner',
+    date: 'Date added',
+    type: 'Type',
+    actions: 'Actions',
+    download: 'Download',
+    delete: 'Delete',
+    deleteConfirm: 'Delete this file?',
+    deleteBlocked: 'Deletion blocked and recorded',
+    starredAdded: 'Added to favorites',
+    starredRemoved: 'Removed from favorites',
+    noFiles: 'No files in this folder yet',
+    noFilesSub: 'Upload a document to start building this folder.',
+    noResults: 'No matching files',
+    noResultsSub: 'Try another search term or clear the filters.',
+    noFavorites: 'No favorites yet',
+    noFavoritesSub: 'Use the star button in the archive to keep a file here.',
+    favoritesSub: 'Files you starred across the archive.',
+    privateArea: 'Private area',
+    restricted: 'This folder is restricted. Access is granted by the system administrator.',
+    noAccess: 'Access restricted',
+    accessNote: 'Prototype rule only. Permissions in this demo are illustrative and are not a security boundary.',
+    backToArchive: 'Back to archive',
+
+    instructionsSub: 'Central board for management notices, instructions and follow-up.',
+    newAnnouncement: 'New announcement',
+    noAnnouncements: 'No announcements published',
+    noAnnouncementsSub: 'New instructions and notices will appear here.',
+    title: 'Title',
+    details: 'Details',
+    priority: 'Priority',
+    audience: 'Target audience',
+    deadline: 'Due date',
+    status: 'Status',
+    save: 'Save',
+    cancel: 'Cancel',
+    close: 'Close',
+    allMembers: 'All members',
+    high: 'High',
+    normal: 'Normal',
+    low: 'Low',
+    statusNew: 'New',
+    statusProgress: 'In progress',
+    statusDone: 'Completed',
+    completeFields: 'Complete the title and details',
+
+    tasksSub: 'Assign work, track status and monitor due dates.',
+    newTask: 'Create assignment',
+    noTasks: 'No assignments yet',
+    noTasksSub: 'Created assignments will be listed here.',
+    enterTitle: 'Enter a title',
+    statusUpdated: 'Status updated',
+
+    activitySub: 'Actions recorded in this browser-based demonstration.',
+    action: 'Action',
+    user: 'User',
+    when: 'Date',
+    noActivity: 'No activity recorded',
+    noActivitySub: 'Sign-in, uploads, downloads and changes appear here.',
+
+    usersSub: 'Demonstration accounts and approval states.',
+    addUser: 'Add demo user',
+    protectedAccount: 'Protected',
+    active: 'Active',
+    pending: 'Pending approval',
+    suspend: 'Suspend',
+    restore: 'Restore',
+    role: 'Role',
+    enterNameEmail: 'Enter a name and a valid email',
+    manager: 'Manager',
+    member: 'Member',
+
+    settingsSub: 'Prototype information and local data controls.',
+    envTitle: 'Local demonstration environment',
+    storageLabel: 'Storage',
+    storageValue: 'Browser localStorage — files and records stay in this browser profile.',
+    orgLabel: 'Organisation',
+    logoLabel: 'Organisation logo',
+    logoLoaded: 'Loaded from assets/eha-logo.jpg',
+    logoEmbedded: 'File not found — the embedded copy of the logo is showing. Add the image file to the assets folder.',
+    logoMissing: 'Not found — the text fallback is showing. Add the image file to the assets folder.',
+    checking: 'Checking…',
+    reset: 'Reset demo data',
+    resetConfirm: 'Clear all prototype data from this browser?',
+    resetDone: 'Demo data cleared',
+    limitationsTitle: 'Important limitations',
+    limitations: [
+      'Demo sign-in is not real authentication.',
+      'Access rules are illustrative and are not security boundaries.',
+      'Data is stored in this browser only and is not synchronised to other devices.',
+      'Do not upload real or confidential healthcare or government documents.',
+      'A production version needs server-side authorisation, encrypted storage, backups and institutional approval.'
+    ],
+    prototypeNote: 'Prototype — local demonstration only. Not a production archive.',
+    versionLabel: 'Version',
+    prototypeBadge: 'Prototype',
+
+    actSignIn: 'Sign in',
+    actSignOut: 'Sign out',
+    actUpload: 'Upload',
+    actDownload: 'Download',
+    actDelete: 'Delete',
+    actBlockedDelete: 'Blocked deletion attempt',
+    actPublish: 'Publish announcement',
+    actCreateTask: 'Create assignment',
+    actUpdateTask: 'Update assignment',
+    actCreateUser: 'Create demo user',
+    actActivateUser: 'Activate user',
+    actSuspendUser: 'Suspend user'
+  },
+
+  ar: {
+    orgName: 'الهيئة العامة للرعاية الصحية',
+    orgUnit: 'إدارة الرعاية الثانوية والثالثية',
+    appName: 'مساحة عمل الإدارة',
+    mainNav: 'التنقل الرئيسي',
+    workspaceGroup: 'مساحة العمل',
+    adminGroup: 'الإدارة',
+
+    navDashboard: 'لوحة التحكم',
+    navArchive: 'الأرشيف',
+    navFavorites: 'المفضلة',
+    navInstructions: 'التعليمات والإعلانات',
+    navInstructionsShort: 'التعليمات',
+    navTasks: 'التكليفات والمهام',
+    navMembers: 'أعضاء الإدارة',
+    navActivity: 'سجل النشاط',
+    navUsers: 'إدارة المستخدمين',
+    navSettings: 'الإعدادات',
+
+    signIn: 'تسجيل الدخول',
+    signOut: 'تسجيل الخروج',
+    language: 'English',
+    languageTitle: 'التبديل إلى الإنجليزية',
+    languageLabel: 'اللغة',
+    email: 'البريد الإلكتروني',
+    password: 'كلمة المرور',
+    loginEyebrow: 'أرشيف المستندات وسير العمل',
+    loginTitle: 'الدخول إلى مساحة عمل الإدارة',
+    loginSubtitle: 'مكان واحد للتقارير والمستندات والتعميمات والمتابعة اليومية.',
+    demoAccounts: 'حسابات تجريبية',
+    demoNote: 'دخول تجريبي فقط: لا يوجد تحقق حقيقي من الهوية ولا خادم ولا اتصال خارجي.',
+    loginNote: 'نسخة تجريبية للعرض. لا تُدخل مستندات حقيقية أو سرية.',
+    invalidEmail: 'أدخل بريدًا إلكترونيًا صحيحًا',
+    roleAdmin: 'مدير النظام',
+    roleMember: 'عضو',
+    adminName: 'مدير النظام',
+    memberName: 'عضو تجريبي',
+    ownerAccess: 'صلاحية المالك',
+
+    welcome: 'مرحبًا بعودتك',
+    welcomeSub: 'مساحة موحدة للمستندات والتقارير والتنسيق اليومي.',
+    openArchive: 'فتح الأرشيف',
+    metricFiles: 'الملفات المؤرشفة',
+    metricUsers: 'المستخدمون المسجلون',
+    metricNotices: 'الإعلانات النشطة',
+    metricTasks: 'التكليفات المفتوحة',
+    quickAccess: 'الوصول السريع',
+    recentActivity: 'أحدث الأنشطة',
+    latestNotices: 'آخر الإعلانات',
+    openAssignments: 'تكليفات مفتوحة',
+    viewAll: 'عرض الكل',
+    folderCount: 'مجلدات',
+    fileCount: 'ملفات',
+    noActivityYet: 'لا يوجد نشاط حتى الآن',
+    noActivityYetSub: 'يُسجل هنا الدخول والرفع والتغييرات.',
+    noNoticesYet: 'لا توجد إعلانات حتى الآن',
+    noNoticesYetSub: 'ستظهر هنا تعميمات الإدارة والتعليمات.',
+    noTasksYet: 'لا توجد تكليفات مفتوحة',
+    noTasksYetSub: 'تظهر هنا التكليفات التي ينشئها مدير النظام.',
+    today: 'اليوم',
+
+    archive: 'الأرشيف',
+    archiveSub: 'تصفح أرشيف الإدارة ومجلداته المشتركة.',
+    folderContents: 'محتويات المجلد',
+    subfolderContents: 'محتويات المجلد الفرعي',
+    breadcrumbRoot: 'الأرشيف',
+    search: 'ابحث في الأرشيف…',
+    searchAll: 'ابحث في كل المجلدات…',
+    allTypes: 'كل الأنواع',
+    scopeFolder: 'هذا المجلد',
+    scopeAll: 'كل المجلدات',
+    starredOnly: 'المفضلة فقط',
+    upload: 'رفع ملف',
+    uploadTitle: 'رفع ملفات',
+    selectFiles: 'اختر الملفات',
+    chooseFolderFirst: 'اختر مجلدًا أولًا',
+    selectAtLeastOne: 'اختر ملفًا واحدًا على الأقل',
+    filesAdded: 'تمت إضافة الملفات إلى الأرشيف التجريبي المحلي',
+    uploadHint: 'تُحفظ الملفات في هذا المتصفح فقط. هذه نسخة تجريبية وليست أرشيفًا إنتاجيًا آمنًا.',
+    largeFile: 'حجمه أكبر من 2 ميجابايت وقد لا يتسع له تخزين المتصفح',
+    storageFull: 'تخزين المتصفح ممتلئ. احذف بعض الملفات أو أعد ضبط البيانات التجريبية.',
+    name: 'الاسم',
+    folder: 'المجلد',
+    owner: 'المالك',
+    date: 'تاريخ الإضافة',
+    type: 'النوع',
+    actions: 'الإجراءات',
+    download: 'تنزيل',
+    delete: 'حذف',
+    deleteConfirm: 'هل تريد حذف هذا الملف؟',
+    deleteBlocked: 'تم منع الحذف وتسجيل المحاولة',
+    starredAdded: 'أُضيف إلى المفضلة',
+    starredRemoved: 'أُزيل من المفضلة',
+    noFiles: 'لا توجد ملفات في هذا المجلد حتى الآن',
+    noFilesSub: 'ارفع مستندًا للبدء في استخدام هذا المجلد.',
+    noResults: 'لا توجد ملفات مطابقة',
+    noResultsSub: 'جرّب كلمة بحث أخرى أو أمسح عوامل التصفية.',
+    noFavorites: 'لا توجد ملفات في المفضلة',
+    noFavoritesSub: 'استخدم زر النجمة في الأرشيف لإضافة ملف هنا.',
+    favoritesSub: 'الملفات التي أضفتها إلى المفضلة في الأرشيف.',
+    privateArea: 'مساحة خاصة',
+    restricted: 'هذا المجلد محمي. يحدد مدير النظام صلاحية الوصول إليه.',
+    noAccess: 'الوصول غير مصرح',
+    accessNote: 'قاعدة في النسخة التجريبية فقط. الصلاحيات هنا توضيحية وليست حدًا أمنيًا.',
+    backToArchive: 'العودة إلى الأرشيف',
+
+    instructionsSub: 'لوحة مركزية لتعميمات الإدارة والتعليمات والمتابعة.',
+    newAnnouncement: 'إعلان جديد',
+    noAnnouncements: 'لا توجد إعلانات منشورة',
+    noAnnouncementsSub: 'ستظهر هنا التعليمات والتنبيهات الجديدة.',
+    title: 'العنوان',
+    details: 'التفاصيل',
+    priority: 'الأولوية',
+    audience: 'الفئة المستهدفة',
+    deadline: 'الموعد النهائي',
+    status: 'الحالة',
+    save: 'حفظ',
+    cancel: 'إلغاء',
+    close: 'إغلاق',
+    allMembers: 'جميع الأعضاء',
+    high: 'عاجل',
+    normal: 'عادي',
+    low: 'منخفض',
+    statusNew: 'جديد',
+    statusProgress: 'جارٍ التنفيذ',
+    statusDone: 'مكتمل',
+    completeFields: 'أكمل العنوان والتفاصيل',
+
+    tasksSub: 'كلّف الأعمال وتابع حالتها ومواعيدها النهائية.',
+    newTask: 'إنشاء تكليف',
+    noTasks: 'لا توجد تكليفات حتى الآن',
+    noTasksSub: 'ستظهر التكليفات التي تُنشأ هنا.',
+    enterTitle: 'أدخل عنوانًا',
+    statusUpdated: 'تم تحديث الحالة',
+
+    activitySub: 'الإجراءات المسجلة في هذه النسخة التجريبية داخل المتصفح.',
+    action: 'الإجراء',
+    user: 'المستخدم',
+    when: 'التاريخ',
+    noActivity: 'لا يوجد نشاط مسجل',
+    noActivitySub: 'يظهر هنا الدخول والرفع والتنزيل والتغييرات.',
+
+    usersSub: 'حسابات تجريبية وحالات الاعتماد.',
+    addUser: 'إضافة مستخدم تجريبي',
+    protectedAccount: 'محمي',
+    active: 'نشط',
+    pending: 'بانتظار الموافقة',
+    suspend: 'إيقاف',
+    restore: 'إعادة تفعيل',
+    role: 'الدور',
+    enterNameEmail: 'أدخل الاسم وبريدًا إلكترونيًا صحيحًا',
+    manager: 'مدير',
+    member: 'عضو',
+
+    settingsSub: 'معلومات النسخة التجريبية وضوابط البيانات المحلية.',
+    envTitle: 'بيئة تجريبية محلية',
+    storageLabel: 'التخزين',
+    storageValue: 'localStorage في المتصفح — تبقى الملفات والسجلات داخل هذا المتصفح.',
+    orgLabel: 'الهيئة',
+    logoLabel: 'شعار الهيئة',
+    logoLoaded: 'تم تحميله من assets/eha-logo.jpg',
+    logoEmbedded: 'الملف غير موجود — تُعرض نسخة مضمّنة من الشعار. أضف ملف الصورة إلى مجلد assets.',
+    logoMissing: 'غير موجود — يُعرض البديل النصي. أضف ملف الصورة إلى مجلد assets.',
+    checking: 'جارٍ التحقق…',
+    reset: 'إعادة ضبط البيانات التجريبية',
+    resetConfirm: 'هل تريد مسح كل بيانات النسخة التجريبية من هذا المتصفح؟',
+    resetDone: 'تم مسح البيانات التجريبية',
+    limitationsTitle: 'حدود مهمة',
+    limitations: [
+      'تسجيل الدخول التجريبي ليس تحققًا حقيقيًا من الهوية.',
+      'قواعد الوصول توضيحية وليست حدودًا أمنية.',
+      'البيانات محفوظة في هذا المتصفح فقط ولا تُزامن مع أجهزة أخرى.',
+      'لا ترفع مستندات صحية أو حكومية حقيقية أو سرية.',
+      'النسخة الإنتاجية تحتاج إلى تحقق من الصلاحيات على الخادم وتخزين مشفّر ونسخ احتياطي واعتماد مؤسسي.'
+    ],
+    prototypeNote: 'نسخة تجريبية — عرض محلي فقط. ليست أرشيفًا إنتاجيًا.',
+    versionLabel: 'الإصدار',
+    prototypeBadge: 'نسخة تجريبية',
+
+    actSignIn: 'تسجيل دخول',
+    actSignOut: 'تسجيل خروج',
+    actUpload: 'رفع ملف',
+    actDownload: 'تنزيل ملف',
+    actDelete: 'حذف ملف',
+    actBlockedDelete: 'محاولة حذف ممنوعة',
+    actPublish: 'نشر إعلان',
+    actCreateTask: 'إنشاء تكليف',
+    actUpdateTask: 'تحديث تكليف',
+    actCreateUser: 'إنشاء مستخدم تجريبي',
+    actActivateUser: 'تفعيل مستخدم',
+    actSuspendUser: 'إيقاف مستخدم'
+  }
+};
+
+function t(key) {
+  const pack = DICT[state.lang] || DICT.en;
+  if (pack[key] !== undefined) return pack[key];
+  if (DICT.en[key] !== undefined) return DICT.en[key];
+  return key;
+}
+
+/* 4. State, storage and helpers ------------------------------------------- */
+
+const state = {
+  user: null,
+  lang: 'en',
+  page: 'dashboard',
+  folder: '',
+  activeSub: '',
+  files: [],
+  users: [],
+  announcements: [],
+  tasks: [],
+  activity: [],
+  favorites: [],
+  ui: { q: '', type: '', starred: false, scope: 'folder' }
+};
+
+const $ = (selector, root) => (root || document).querySelector(selector);
+
+function esc(value) {
+  return String(value === null || value === undefined ? '' : value).replace(/[&<>"']/g, c => (
+    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+  ));
+}
+
+function num(value) {
+  const locale = state.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB';
+  return new Intl.NumberFormat(locale).format(value);
+}
+
+function nowStamp() {
+  const locale = state.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB';
+  return new Date().toLocaleString(locale, { dateStyle: 'short', timeStyle: 'short' });
+}
+
+function readArray(value) {
+  return Array.isArray(value) ? value : [];
+}
+
+function loadState() {
+  let saved = {};
+  try {
+    saved = JSON.parse(localStorage.getItem(DB_KEY) || '{}') || {};
+  } catch (err) {
+    console.warn('Saved demo data could not be read and was ignored.', err);
+  }
+  if (saved.lang === 'ar' || saved.lang === 'en') state.lang = saved.lang;
+  state.files = readArray(saved.files);
+  state.users = readArray(saved.users);
+  state.announcements = readArray(saved.announcements);
+  state.tasks = readArray(saved.tasks);
+  state.activity = readArray(saved.activity);
+  state.favorites = readArray(saved.favorites);
+}
+
+function persist() {
+  const payload = {
+    lang: state.lang,
+    files: state.files,
+    users: state.users,
+    announcements: state.announcements,
+    tasks: state.tasks,
+    activity: state.activity,
+    favorites: state.favorites
+  };
+  try {
+    localStorage.setItem(DB_KEY, JSON.stringify(payload));
+    return true;
+  } catch (err) {
+    console.warn('Could not save demo data.', err);
+    toast(t('storageFull'), true);
+    return false;
+  }
+}
+
+let toastTimer = null;
+function toast(message, isError) {
+  const el = $('#toast');
+  if (!el) return;
+  el.textContent = message;
+  el.classList.toggle('error', !!isError);
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+}
+
+function logActivity(actionKey, detail) {
+  state.activity.unshift({
+    action: actionKey,
+    detail: detail || '',
+    user: currentUserName(),
+    userKey: state.user ? state.user.nameKey : '',
+    date: nowStamp()
+  });
+  state.activity = state.activity.slice(0, 200);
+  persist();
+}
+
+function actorName(entry) {
+  if (entry.userKey && DICT[state.lang] && DICT[state.lang][entry.userKey]) {
+    return DICT[state.lang][entry.userKey];
+  }
+  return entry.user || '';
+}
+
+function activityLabel(entry) {
+  const pack = DICT[state.lang] || DICT.en;
+  if (pack[entry.action]) return pack[entry.action];
+  /* Records written by the first version hold a plain sentence. */
+  return entry.action || '';
+}
+
+/* Folder and member lookups ------------------------------------------------ */
+function rootFolder(id) {
+  return ROOT_FOLDERS.find(f => f.id === id) || null;
+}
+
+function rootLabel(folder) {
+  if (!folder) return '';
+  return state.lang === 'ar' ? folder.ar : folder.en;
+}
+
+function subfoldersOf(rootId) {
+  if (rootId === 'doctor') {
+    return DOCTORS.map((name, i) => ({ id: 'doctor_' + i, name: name, nameEn: name, private: false }));
+  }
+  if (rootId === 'daily') {
+    return DAILY_SUBFOLDERS.map((item, i) => ({ id: 'daily_' + i, name: item.ar, nameEn: item.en, private: false }));
+  }
+  if (rootId === 'members') {
+    return MEMBERS.map((name, i) => ({ id: 'member_' + i, name: name, nameEn: name, private: true }));
+  }
+  return [];
+}
+
+function subfolder(id) {
+  for (const root of ROOT_FOLDERS) {
+    const found = subfoldersOf(root.id).find(s => s.id === id);
+    if (found) return found;
+  }
+  return null;
+}
+
+function subLabel(sub) {
+  if (!sub) return '';
+  if (state.lang === 'ar') return sub.name;
+  return sub.nameEn || sub.name;
+}
+
+/* Human label for any folder id, root or sub. */
+function folderLabel(id) {
+  const root = rootFolder(id);
+  if (root) return rootLabel(root);
+  const sub = subfolder(id);
+  if (sub) return subLabel(sub);
+  return id || '';
+}
+
+function canViewFolder(folderId) {
+  if (!folderId) return true;
+  const root = rootFolder(folderId);
+  if (root && root.private && state.user.role !== 'admin') return false;
+  if (folderId.indexOf('member_') === 0) {
+    if (state.user.role === 'admin') return true;
+    return folderId === 'member_' + MEMBER_OPEN_INDEX;
+  }
+  return true;
+}
+
+function fileCountFor(folderId) {
+  return state.files.filter(f => f.folder === folderId).length;
+}
+
+/* Users and roles --------------------------------------------------------- */
+function currentUserName() {
+  if (!state.user) return '';
+  return state.user.nameKey ? t(state.user.nameKey) : (state.user.name || '');
+}
+
+function userInitial(name) {
+  const clean = String(name || '').trim();
+  return clean ? clean.charAt(0) : '?';
+}
+
+/* 5. App shell ------------------------------------------------------------ */
+
+/* The relative file assets/eha-logo.jpg is the primary source. If it cannot be
+   loaded (index.html opened on its own, on a phone, or the folder was not
+   copied), the identical JPEG embedded at the end of this script is used. The
+   plain text fallback appears only if both of those fail. */
+let logoFileBroken = false;
+
+function logoSource() {
+  return logoFileBroken ? LOGO_DATA_URI : LOGO_SRC;
+}
+
+function logoMarkup(variant, extraClass) {
+  const alt = esc(t('orgName') + ' — ' + t('orgUnit'));
+  return '<span class="logo-frame logo-' + variant + (extraClass ? ' ' + extraClass : '') + '">' +
+    '<img class="logo-img" src="' + logoSource() + '" alt="' + alt + '" decoding="async" onerror="logoFailed(this)">' +
+    '<span class="logo-fallback" aria-hidden="true">' + esc(t('orgName')) + '<br>' + esc(t('orgUnit')) + '</span>' +
+    '</span>';
+}
+
+function logoFailed(img) {
+  const source = img.getAttribute('src') || '';
+  if (source.indexOf('data:') !== 0) {
+    /* Relative file missing: switch this image, and every later render, to the
+       embedded copy of the same bytes. */
+    logoFileBroken = true;
+    img.src = LOGO_DATA_URI;
+    return;
+  }
+  const frame = img.closest('.logo-frame');
+  if (!frame) return;
+  frame.classList.add('is-missing');
+  const fallback = frame.querySelector('.logo-fallback');
+  if (fallback) fallback.removeAttribute('aria-hidden');
+}
+
+function navItems() {
+  const items = [
+    { id: 'dashboard',    icon: 'dashboard', label: t('navDashboard') },
+    { id: 'archive',      icon: 'archive',   label: t('navArchive') },
+    { id: 'favorites',    icon: 'star',      label: t('navFavorites') },
+    { id: 'instructions', icon: 'megaphone', label: t('navInstructionsShort') },
+    { id: 'tasks',        icon: 'tasks',     label: t('navTasks') },
+    { id: 'members',      icon: 'users',     label: t('navMembers') },
+    { id: 'activity',     icon: 'activity',  label: t('navActivity') }
+  ];
+  if (state.user.role === 'admin') {
+    items.push({ id: 'users', icon: 'userCog', label: t('navUsers') });
+    items.push({ id: 'settings', icon: 'settings', label: t('navSettings') });
+  }
+  return items;
+}
+
+function pageTitle() {
+  if (state.page === 'archive') {
+    const current = state.activeSub || state.folder;
+    return current ? folderLabel(current) : t('navArchive');
+  }
+  const item = navItems().find(i => i.id === state.page);
+  return item ? item.label : t('navDashboard');
+}
+
+function renderApp() {
+  const rtl = state.lang === 'ar';
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+  document.title = t('orgName') + ' | ' + t('orgUnit');
+
+  const nav = navItems();
+  const adminItems = nav.filter(i => i.id === 'users' || i.id === 'settings');
+  const mainItems = nav.filter(i => i.id !== 'users' && i.id !== 'settings');
+  const navButton = item =>
+    '<button type="button" class="nav-item' + (state.page === item.id ? ' active' : '') + '" ' +
+    'onclick="go(\'' + item.id + '\')" aria-current="' + (state.page === item.id ? 'page' : 'false') + '">' +
+    icon(item.icon, 'nav-ico') + '<span>' + esc(item.label) + '</span></button>';
+
+  $('#root').innerHTML =
+    '<div class="app">' +
+      '<aside class="sidebar" id="sidebar">' +
+        '<div class="brand">' +
+          logoMarkup('brand') +
+          '<div class="brand-text">' +
+            '<strong>' + esc(t('orgName')) + '</strong>' +
+            '<small>' + esc(t('orgUnit')) + '</small>' +
+          '</div>' +
+        '</div>' +
+        '<nav class="nav" aria-label="' + esc(t('mainNav')) + '">' +
+          '<div class="nav-label">' + esc(t('workspaceGroup')) + '</div>' +
+          mainItems.map(navButton).join('') +
+          (adminItems.length
+            ? '<div class="nav-sep"></div><div class="nav-label">' + esc(t('adminGroup')) + '</div>' + adminItems.map(navButton).join('')
+            : '') +
+        '</nav>' +
+        '<div class="sidebar-foot">' +
+          '<button type="button" class="btn ghost sm mobile-signout" onclick="logout()">' +
+            icon('logout', 'nav-ico') + '<span>' + esc(t('signOut')) + '</span></button>' +
+          '<span class="badge"><i></i>' + esc(t('prototypeBadge')) + '</span>' +
+          '<div>' + esc(t('prototypeNote')) + '</div>' +
+          '<div style="margin-top:6px">' + esc(t('versionLabel')) + ' ' + APP_VERSION + '</div>' +
+        '</div>' +
+      '</aside>' +
+      '<main class="main">' +
+        '<header class="topbar">' +
+          '<button type="button" class="icon-btn menu-btn" onclick="openSidebar()" aria-label="' + esc(t('mainNav')) + '">' + icon('menu') + '</button>' +
+          '<div class="crumb">' +
+            '<div class="crumb-org">' + esc(t('orgUnit')) + '</div>' +
+            '<h2>' + esc(pageTitle()) + '</h2>' +
+          '</div>' +
+          '<div class="top-actions">' +
+            '<button type="button" class="btn ghost sm lang-btn" onclick="toggleLang()" title="' + esc(t('languageTitle')) + '">' +
+              icon('globe', 'nav-ico') + '<span>' + esc(t('language')) + '</span></button>' +
+            '<div class="user-pill">' +
+              '<div class="avatar">' + esc(userInitial(currentUserName())) + '</div>' +
+              '<div><b>' + esc(currentUserName()) + '</b><span dir="ltr">' + esc(state.user.email) + '</span></div>' +
+            '</div>' +
+            '<button type="button" class="btn ghost sm signout-btn" onclick="logout()">' + esc(t('signOut')) + '</button>' +
+          '</div>' +
+        '</header>' +
+        '<section class="content" id="view"></section>' +
+      '</main>' +
+    '</div>';
+
+  renderPage();
+}
+
+function go(page) {
+  state.page = page;
+  state.ui = { q: '', type: '', starred: false, scope: 'folder' };
+  if (page === 'members') {
+    state.folder = 'members';
+    state.activeSub = '';
+  }
+  closeSidebar();
+  renderApp();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderPage() {
+  const view = $('#view');
+  if (!view) return;
+  const renderers = {
+    dashboard: renderDashboard,
+    archive: renderArchive,
+    members: renderArchive,
+    favorites: renderFavorites,
+    instructions: renderAnnouncements,
+    tasks: renderTasks,
+    activity: renderActivity,
+    users: renderUsers,
+    settings: renderSettings
+  };
+  const render = renderers[state.page] || renderDashboard;
+  view.innerHTML = render();
+  view.classList.remove('view-enter');
+  void view.offsetWidth;
+  view.classList.add('view-enter');
+  if (state.page === 'settings') probeLogo();
+}
+
+function toggleLang() {
+  state.lang = state.lang === 'en' ? 'ar' : 'en';
+  persist();
+  if (state.user) renderApp();
+  else renderLogin();
+}
+
+function openSidebar() {
+  const sidebar = $('#sidebar');
+  const scrim = $('#scrim');
+  if (sidebar) sidebar.classList.add('open');
+  if (scrim) scrim.classList.add('show');
+}
+
+function closeSidebar() {
+  const sidebar = $('#sidebar');
+  const scrim = $('#scrim');
+  if (sidebar) sidebar.classList.remove('open');
+  if (scrim) scrim.classList.remove('show');
+}
+
+/* 6. Login screen --------------------------------------------------------- */
+
+function renderLogin() {
+  const rtl = state.lang === 'ar';
+  document.documentElement.lang = state.lang;
+  document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+  document.title = t('signIn') + ' | ' + t('orgName');
+
+  $('#root').innerHTML =
+    '<div class="login">' +
+      '<aside class="login-aside">' +
+        '<div>' + logoMarkup('aside') + '</div>' +
+        '<div>' +
+          '<div class="eyebrow" style="color:#7fd8cf">' + esc(t('orgName')) + '</div>' +
+          '<h1>' + esc(t('orgUnit')) + '</h1>' +
+          '<p>' + esc(t('loginSubtitle')) + '</p>' +
+          '<div class="aside-foot">' +
+            '<span>' + esc(t('navArchive')) + '</span>' +
+            '<span>' + esc(t('navInstructions')) + '</span>' +
+            '<span>' + esc(t('navTasks')) + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</aside>' +
+      '<main class="login-main">' +
+        '<div class="login-card">' +
+          logoMarkup('card') +
+          '<div class="eyebrow">' + esc(t('loginEyebrow')) + '</div>' +
+          '<h2>' + esc(t('loginTitle')) + '</h2>' +
+          '<p class="login-sub">' + esc(t('orgUnit')) + '</p>' +
+          '<div class="field"><label for="email">' + esc(t('email')) + '</label>' +
+            '<input class="input" id="email" type="email" value="admin@eha.local" autocomplete="username" dir="ltr"></div>' +
+          '<div class="field"><label for="password">' + esc(t('password')) + '</label>' +
+            '<input class="input" id="password" type="password" value="demo123" autocomplete="current-password" dir="ltr"></div>' +
+          '<button type="button" class="btn block" onclick="login()">' + esc(t('signIn')) + '</button>' +
+          '<div class="demo-box"><b>' + esc(t('demoAccounts')) + '</b>' +
+            '<code>admin@eha.local</code> / <code>demo123</code><br>' +
+            '<code>member@eha.local</code> / <code>demo123</code>' +
+            '<div style="margin-top:8px">' + esc(t('demoNote')) + '</div></div>' +
+          '<div class="login-lang">' +
+            '<span>' + esc(t('orgName')) + '</span>' +
+            '<button type="button" class="btn ghost sm" onclick="toggleLang()" title="' + esc(t('languageTitle')) + '">' +
+              icon('globe', 'nav-ico') + '<span>' + esc(t('language')) + '</span></button>' +
+          '</div>' +
+          '<div class="login-note">' + esc(t('loginNote')) + '</div>' +
+        '</div>' +
+      '</main>' +
+    '</div>';
+}
+
+function login() {
+  const emailField = $('#email');
+  const email = (emailField ? emailField.value : '').trim().toLowerCase();
+  if (!email || email.indexOf('@') < 1 || email.indexOf('@') === email.length - 1) {
+    toast(t('invalidEmail'), true);
+    return;
+  }
+  const isAdmin = email === 'admin@eha.local';
+  state.user = {
+    email: email,
+    nameKey: isAdmin ? 'adminName' : 'memberName',
+    role: isAdmin ? 'admin' : 'member',
+    approved: true
+  };
+  state.page = 'dashboard';
+  state.folder = '';
+  state.activeSub = '';
+  logActivity('actSignIn', email);
+  renderApp();
+}
+
+function logout() {
+  logActivity('actSignOut', state.user ? state.user.email : '');
+  state.user = null;
+  renderLogin();
+}
+
+/* 7. Dashboard ------------------------------------------------------------ */
+
+function renderDashboard() {
+  const openTasks = state.tasks.filter(x => x.status !== 'Completed');
+  const metrics = [
+    { label: t('metricFiles'), value: state.files.length, icon: 'folder', tone: '' },
+    { label: t('metricUsers'), value: 1 + state.users.length, icon: 'users', tone: 'navy' },
+    { label: t('metricNotices'), value: state.announcements.length, icon: 'megaphone', tone: 'gold' },
+    { label: t('metricTasks'), value: openTasks.length, icon: 'tasks', tone: '' }
+  ];
+
+  return '<div class="view-head">' +
+      '<div>' +
+        '<div class="eyebrow">' + esc(t('orgName')) + ' · ' + esc(t('appName')) + '</div>' +
+        '<h1>' + esc(t('welcome')) + ', ' + esc(currentUserName()) + '</h1>' +
+        '<p>' + esc(t('welcomeSub')) + '</p>' +
+      '</div>' +
+      '<div class="view-actions">' +
+        '<button type="button" class="btn" onclick="go(\'archive\')">' + icon('archive', 'nav-ico') +
+          '<span>' + esc(t('openArchive')) + '</span></button>' +
+      '</div>' +
+    '</div>' +
+    '<div class="grid-metrics stagger">' +
+      metrics.map(m =>
+        '<div class="metric">' +
+          '<div><div class="label">' + esc(m.label) + '</div>' +
+          '<div class="num">' + num(m.value) + '</div></div>' +
+          '<div class="metric-ico ' + m.tone + '">' + icon(m.icon) + '</div>' +
+        '</div>').join('') +
+    '</div>' +
+    '<div class="section-head">' +
+      '<h2>' + esc(t('quickAccess')) + '</h2>' +
+      '<span class="muted">' + num(ROOT_FOLDERS.length) + ' ' + esc(t('folderCount')) + '</span>' +
+    '</div>' +
+    '<div class="folder-grid">' +
+      ROOT_FOLDERS.map(f =>
+        '<button type="button" class="folder-card" onclick="openFolder(\'' + f.id + '\')">' +
+          '<span class="folder-ico">' + icon(f.icon) + '</span>' +
+          '<span><b>' + esc(rootLabel(f)) + '</b>' +
+          '<small>' + num(fileCountFor(f.id)) + ' ' + esc(t('fileCount')) + '</small></span>' +
+        '</button>').join('') +
+    '</div>' +
+    '<div class="two-col">' +
+      '<div class="panel">' +
+        '<div class="panel-head"><h3>' + esc(t('recentActivity')) + '</h3>' +
+          '<button type="button" class="btn ghost sm" onclick="go(\'activity\')">' + esc(t('viewAll')) + '</button></div>' +
+        '<div class="panel-body tight">' + activityTable(state.activity.slice(0, 5), true) + '</div>' +
+      '</div>' +
+      '<div class="stack">' +
+        '<div class="panel">' +
+          '<div class="panel-head"><h3>' + esc(t('latestNotices')) + '</h3>' +
+            '<button type="button" class="btn ghost sm" onclick="go(\'instructions\')">' + esc(t('viewAll')) + '</button></div>' +
+          '<div class="panel-body">' + announcementPreview() + '</div>' +
+        '</div>' +
+        '<div class="panel">' +
+          '<div class="panel-head"><h3>' + esc(t('openAssignments')) + '</h3>' +
+            '<button type="button" class="btn ghost sm" onclick="go(\'tasks\')">' + esc(t('viewAll')) + '</button></div>' +
+          '<div class="panel-body">' + taskPreview(openTasks) + '</div>' +
+        '</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="footer-note">' + esc(t('prototypeNote')) + '</div>';
+}
+
+function announcementPreview() {
+  if (!state.announcements.length) {
+    return '<div class="empty" style="padding:18px 0"><b>' + esc(t('noNoticesYet')) + '</b>' +
+      '<p>' + esc(t('noNoticesYetSub')) + '</p></div>';
+  }
+  return '<div class="ann-list">' + state.announcements.slice(0, 3).map(a =>
+    '<div class="ann-item" style="padding:12px 14px">' +
+      '<div class="ann-top"><h3 style="font-size:13px">' + esc(a.title) + '</h3>' +
+        priorityTag(a.priority) + '</div>' +
+      '<p style="font-size:12.5px">' + esc(a.details) + '</p>' +
+      '<div class="ann-meta"><span>' + esc(a.date) + '</span></div>' +
+    '</div>').join('') + '</div>';
+}
+
+function taskPreview(openTasks) {
+  if (!openTasks.length) {
+    return '<div class="empty" style="padding:18px 0"><b>' + esc(t('noTasksYet')) + '</b>' +
+      '<p>' + esc(t('noTasksYetSub')) + '</p></div>';
+  }
+  return '<div class="ann-list">' + openTasks.slice(0, 3).map(x =>
+    '<div class="ann-item" style="padding:12px 14px">' +
+      '<div class="ann-top"><h3 style="font-size:13px">' + esc(x.title) + '</h3>' + statusTag(x.status) + '</div>' +
+      '<div class="ann-meta"><span>' + esc(x.audienceLabel || x.audience || '') + '</span>' +
+        (x.deadline ? '<span>' + esc(t('deadline')) + ': ' + esc(x.deadline) + '</span>' : '') + '</div>' +
+    '</div>').join('') + '</div>';
+}
+
+function priorityTag(priority) {
+  const map = { high: ['high', 'red'], normal: ['normal', 'gray'], low: ['low', 'gray'] };
+  if (map[priority]) return '<span class="tag ' + map[priority][1] + '">' + esc(t(map[priority][0])) + '</span>';
+  return priority ? '<span class="tag gray">' + esc(priority) + '</span>' : '';
+}
+
+function statusTag(status) {
+  const map = { New: 'statusNew', 'In progress': 'statusProgress', Completed: 'statusDone' };
+  const tone = status === 'Completed' ? 'gray' : (status === 'In progress' ? 'gold' : 'teal');
+  return '<span class="tag ' + (tone === 'teal' ? '' : tone) + '">' + esc(map[status] ? t(map[status]) : status) + '</span>';
+}
+
+/* 8. Archive, folder tree and file table ---------------------------------- */
+
+function openFolder(id) {
+  state.folder = id;
+  state.activeSub = '';
+  state.page = 'archive';
+  state.ui = { q: '', type: '', starred: false, scope: 'folder' };
+  closeSidebar();
+  renderApp();
+}
+
+function openSub(id) {
+  const sub = subfolder(id);
+  if (sub && sub.private && !canViewFolder(id)) {
+    toast(t('noAccess'), true);
+    return;
+  }
+  state.activeSub = id;
+  state.ui = { q: '', type: '', starred: false, scope: 'folder' };
+  renderApp();
+}
+
+function selectFolder(id) {
+  state.page = 'archive';
+  state.folder = id;
+  state.activeSub = '';
+  state.ui = { q: '', type: '', starred: false, scope: 'folder' };
+  renderApp();
+}
+
+function renderArchive() {
+  const folderId = state.page === 'members' ? 'members' : (state.folder || '');
+  const root = rootFolder(folderId);
+  const subs = root ? subfoldersOf(root.id) : [];
+  const activeSub = state.activeSub || '';
+  const currentId = activeSub || folderId;
+
+  if (currentId && !canViewFolder(currentId)) {
+    return '<div class="view-head"><div>' +
+        '<div class="eyebrow">' + esc(t('archive')) + '</div>' +
+        '<h1>' + esc(t('noAccess')) + '</h1>' +
+        '<p>' + esc(t('restricted')) + '</p>' +
+      '</div><div class="view-actions">' +
+        '<button type="button" class="btn secondary" onclick="selectFolder(\'\')">' + esc(t('backToArchive')) + '</button>' +
+      '</div></div>' +
+      '<div class="notice">' + icon('shield', 'nav-ico') +
+        '<div><b>' + esc(t('privateArea')) + '</b><p>' + esc(t('accessNote')) + '</p></div></div>';
+  }
+
+  const baseList = currentId ? state.files.filter(f => f.folder === currentId) : state.files;
+  const heading = currentId ? folderLabel(currentId) : t('archive');
+  const subtitle = activeSub ? t('subfolderContents') : (currentId ? t('folderContents') : t('archiveSub'));
+
+  return '<div class="view-head">' +
+      '<div>' +
+        '<div class="eyebrow">' + esc(t('orgName')) + '</div>' +
+        '<h1>' + esc(heading) + '</h1>' +
+        '<p>' + esc(subtitle) + '</p>' +
+      '</div>' +
+      '<div class="view-actions">' +
+        (currentId ? '<button type="button" class="btn" onclick="uploadDialog()">' + icon('upload', 'nav-ico') +
+          '<span>' + esc(t('upload')) + '</span></button>' : '') +
+      '</div>' +
+    '</div>' +
+    breadcrumb(folderId, activeSub) +
+    '<div class="split">' +
+      '<div class="panel tree">' +
+        '<div class="tree-title"><span>' + esc(t('archive')) + '</span>' +
+          '<span>' + num(ROOT_FOLDERS.length) + '</span></div>' +
+        '<div class="tree-group">' +
+          ROOT_FOLDERS.map(f => {
+            const selected = folderId === f.id;
+            return '<button type="button" class="tree-item' + (selected ? ' selected' : '') + '" ' +
+              'onclick="selectFolder(\'' + f.id + '\')">' +
+              icon(f.private ? 'folderLock' : 'folder') +
+              '<span>' + esc(rootLabel(f)) + '</span>' +
+              '<span class="count">' + num(fileCountFor(f.id)) + '</span>' +
+              '</button>' +
+              (selected && subs.length
+                ? '<div class="tree-sub">' + subs.map(s =>
+                    '<button type="button" class="tree-item' + (activeSub === s.id ? ' selected' : '') + '" ' +
+                    'onclick="openSub(\'' + s.id + '\')">' +
+                    icon(s.private ? 'lock' : 'folder') +
+                    '<span>' + esc(subLabel(s)) + '</span>' +
+                    '<span class="count">' + num(fileCountFor(s.id)) + '</span>' +
+                    '</button>').join('') + '</div>'
+                : '');
+          }).join('') +
+        '</div>' +
+      '</div>' +
+      '<div class="panel">' +
+        '<div class="toolbar">' +
+          '<div class="search-wrap">' + icon('search') +
+            '<input class="input" id="fileSearch" type="search" placeholder="' +
+              esc(currentId ? t('search') : t('searchAll')) + '" value="' + esc(state.ui.q) + '" ' +
+              'oninput="onFilterChange()" aria-label="' + esc(t('search')) + '">' +
+          '</div>' +
+          '<select class="select slim" id="fileType" onchange="onFilterChange()" aria-label="' + esc(t('type')) + '">' +
+            '<option value="">' + esc(t('allTypes')) + '</option>' +
+            ['PDF', 'DOCX', 'XLSX', 'Image', 'Other'].map(x =>
+              '<option value="' + x + '"' + (state.ui.type === x ? ' selected' : '') + '>' + x + '</option>').join('') +
+          '</select>' +
+          '<select class="select slim" id="fileScope" onchange="onFilterChange()" aria-label="' + esc(t('folder')) + '">' +
+            (currentId ? '<option value="folder"' + (state.ui.scope === 'folder' ? ' selected' : '') + '>' + esc(t('scopeFolder')) + '</option>' : '') +
+            '<option value="all"' + (state.ui.scope === 'all' || !currentId ? ' selected' : '') + '>' + esc(t('scopeAll')) + '</option>' +
+          '</select>' +
+          '<button type="button" class="btn ghost sm' + (state.ui.starred ? ' is-on' : '') + '" onclick="toggleStarFilter()" aria-pressed="' + (state.ui.starred ? 'true' : 'false') + '">' +
+            icon('star', 'nav-ico') + '<span>' + esc(t('starredOnly')) + '</span></button>' +
+        '</div>' +
+        '<div id="fileRows">' + fileTable(currentFiles()) + '</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="footer-note">' + esc(t('uploadHint')) + '</div>';
+}
+
+function breadcrumb(folderId, activeSub) {
+  if (!folderId) return '';
+  const root = rootFolder(folderId);
+  const sub = activeSub ? subfolder(activeSub) : null;
+  return '<nav class="breadcrumb" aria-label="' + esc(t('archive')) + '">' +
+    '<button type="button" onclick="selectFolder(\'\')">' + esc(t('breadcrumbRoot')) + '</button>' +
+    '<span class="sep">/</span>' +
+    '<button type="button" onclick="selectFolder(\'' + folderId + '\')">' + esc(rootLabel(root)) + '</button>' +
+    (sub ? '<span class="sep">/</span><span>' + esc(subLabel(sub)) + '</span>' : '') +
+  '</nav>';
+}
+
+function currentFiles() {
+  const folderId = state.page === 'members' ? 'members' : (state.folder || '');
+  const currentId = state.activeSub || folderId;
+  const scope = state.ui.scope === 'all' || !currentId ? 'all' : 'folder';
+  let list = scope === 'all' ? state.files.slice() : state.files.filter(f => f.folder === currentId);
+  list = list.filter(f => canViewFolder(f.folder));
+  return list;
+}
+
+function onFilterChange() {
+  const q = $('#fileSearch');
+  const type = $('#fileType');
+  const scope = $('#fileScope');
+  state.ui.q = q ? q.value : '';
+  state.ui.type = type ? type.value : '';
+  state.ui.scope = scope ? scope.value : 'folder';
+  const rows = $('#fileRows');
+  if (rows) rows.innerHTML = fileTable(currentFiles());
+}
+
+function toggleStarFilter() {
+  state.ui.starred = !state.ui.starred;
+  renderPage();
+}
+
+function filteredFiles(list) {
+  const q = (state.ui.q || '').trim().toLowerCase();
+  return list.filter(f => {
+    if (state.ui.starred && !f.star) return false;
+    if (state.ui.type && (f.type || 'Other') !== state.ui.type) return false;
+    if (!q) return true;
+    const haystack = [(f.name || ''), (f.owner || ''), folderLabel(f.folder)].join(' ').toLowerCase();
+    return haystack.indexOf(q) !== -1;
+  });
+}
+
+function fileTable(list) {
+  const files = filteredFiles(list);
+  if (!files.length) {
+    const searching = !!(state.ui.q || state.ui.type || state.ui.starred);
+    return '<div class="empty">' +
+      '<div class="empty-ico">' + icon('folder') + '</div>' +
+      '<b>' + esc(searching ? t('noResults') : t('noFiles')) + '</b>' +
+      '<p>' + esc(searching ? t('noResultsSub') : t('noFilesSub')) + '</p></div>';
+  }
+  return '<div class="table-wrap"><table>' +
+    '<thead><tr>' +
+      '<th>' + esc(t('name')) + '</th>' +
+      '<th>' + esc(t('folder')) + '</th>' +
+      '<th>' + esc(t('owner')) + '</th>' +
+      '<th>' + esc(t('date')) + '</th>' +
+      '<th>' + esc(t('type')) + '</th>' +
+      '<th>' + esc(t('actions')) + '</th>' +
+    '</tr></thead><tbody>' +
+    files.map(f => {
+      const canDelete = state.user.role === 'admin' || f.ownerEmail === state.user.email;
+      return '<tr>' +
+        '<td><div class="cell-title">' + icon('doc', 'doc-ico') + '<span>' + esc(f.name) + '</span>' +
+          (f.star ? '<span class="star" title="' + esc(t('navFavorites')) + '">★</span>' : '') + '</div></td>' +
+        '<td class="muted">' + esc(folderLabel(f.folder)) + '</td>' +
+        '<td>' + esc(f.owner || '') + '</td>' +
+        '<td class="muted nowrap"><span dir="ltr">' + esc(f.date || '') + '</span></td>' +
+        '<td><span class="tag gray">' + esc(f.type || 'Other') + '</span></td>' +
+        '<td><div class="row-actions">' +
+          '<button type="button" class="icon-btn sm" onclick="downloadFile(\'' + f.id + '\')" title="' + esc(t('download')) + '" aria-label="' + esc(t('download')) + '">' +
+            icon('download') + '</button>' +
+          '<button type="button" class="icon-btn sm' + (f.star ? ' starred' : '') + '" onclick="toggleStar(\'' + f.id + '\')" title="' + esc(t('navFavorites')) + '" aria-label="' + esc(t('navFavorites')) + '">' +
+            (f.star ? '★' : '☆') + '</button>' +
+          (canDelete ? '<button type="button" class="icon-btn sm danger" onclick="deleteFile(\'' + f.id + '\')" title="' + esc(t('delete')) + '" aria-label="' + esc(t('delete')) + '">' +
+            icon('trash') + '</button>' : '') +
+        '</div></td>' +
+      '</tr>';
+    }).join('') +
+    '</tbody></table></div>';
+}
+
+/* 9. Favorites ------------------------------------------------------------ */
+
+function renderFavorites() {
+  const starred = state.files.filter(f => f.star && canViewFolder(f.folder));
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('archive')) + '</div>' +
+        '<h1>' + esc(t('navFavorites')) + '</h1><p>' + esc(t('favoritesSub')) + '</p></div>' +
+      '<div class="view-actions"><button type="button" class="btn secondary" onclick="go(\'archive\')">' +
+        esc(t('backToArchive')) + '</button></div>' +
+    '</div>' +
+    '<div class="panel">' +
+      (starred.length
+        ? fileTable(starred)
+        : '<div class="empty"><div class="empty-ico">' + icon('star') + '</div>' +
+          '<b>' + esc(t('noFavorites')) + '</b><p>' + esc(t('noFavoritesSub')) + '</p></div>') +
+    '</div>' +
+    '<div class="footer-note">' + esc(t('prototypeNote')) + '</div>';
+}
+
+/* 10. Instructions & announcements ---------------------------------------- */
+
+function renderAnnouncements() {
+  const isAdmin = state.user.role === 'admin';
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('orgUnit')) + '</div>' +
+        '<h1>' + esc(t('navInstructions')) + '</h1><p>' + esc(t('instructionsSub')) + '</p></div>' +
+      (isAdmin ? '<div class="view-actions"><button type="button" class="btn" onclick="announcementDialog()">' +
+        icon('plus', 'nav-ico') + '<span>' + esc(t('newAnnouncement')) + '</span></button></div>' : '') +
+    '</div>' +
+    '<div class="panel"><div class="panel-body">' +
+      (state.announcements.length
+        ? '<div class="ann-list">' + state.announcements.map(a =>
+            '<article class="ann-item">' +
+              '<div class="ann-top"><h3>' + esc(a.title) + '</h3>' + priorityTag(a.priority) + '</div>' +
+              '<p>' + esc(a.details) + '</p>' +
+              '<div class="ann-meta">' +
+                '<span>' + esc(audienceLabel(a.audience)) + '</span>' +
+                '<span dir="ltr">' + esc(a.date || '') + '</span>' +
+                '<span>' + esc(a.author || '') + '</span>' +
+              '</div>' +
+            '</article>').join('') + '</div>'
+        : '<div class="empty"><div class="empty-ico">' + icon('megaphone') + '</div>' +
+          '<b>' + esc(t('noAnnouncements')) + '</b><p>' + esc(t('noAnnouncementsSub')) + '</p></div>') +
+    '</div></div>';
+}
+
+function audienceLabel(value) {
+  if (!value || value === '__all__') return t('allMembers');
+  return value;
+}
+
+function announcementDialog() {
+  showModal(t('newAnnouncement'),
+    '<div class="form-grid">' +
+      '<div class="field full"><label for="aTitle">' + esc(t('title')) + '</label><input class="input" id="aTitle"></div>' +
+      '<div class="field full"><label for="aDetails">' + esc(t('details')) + '</label><textarea class="textarea" id="aDetails"></textarea></div>' +
+      '<div class="field"><label for="aPriority">' + esc(t('priority')) + '</label>' +
+        '<select class="select" id="aPriority">' +
+          '<option value="normal">' + esc(t('normal')) + '</option>' +
+          '<option value="high">' + esc(t('high')) + '</option>' +
+          '<option value="low">' + esc(t('low')) + '</option>' +
+        '</select></div>' +
+      '<div class="field"><label for="aAudience">' + esc(t('audience')) + '</label>' +
+        '<select class="select" id="aAudience"><option value="__all__">' + esc(t('allMembers')) + '</option>' +
+          MEMBERS.map(m => '<option value="' + esc(m) + '">' + esc(m) + '</option>').join('') +
+        '</select></div>' +
+    '</div>' +
+    dialogFooter('saveAnnouncement()'));
+}
+
+function saveAnnouncement() {
+  const title = ($('#aTitle') || {}).value || '';
+  const details = ($('#aDetails') || {}).value || '';
+  if (!title.trim() || !details.trim()) {
+    toast(t('completeFields'), true);
+    return;
+  }
+  state.announcements.unshift({
+    title: title.trim(),
+    details: details.trim(),
+    priority: ($('#aPriority') || {}).value || 'normal',
+    audience: ($('#aAudience') || {}).value || '__all__',
+    date: nowStamp(),
+    author: currentUserName()
+  });
+  persist();
+  logActivity('actPublish', title.trim());
+  closeModal();
+  renderPage();
+}
+
+/* 11. Assignments & tasks ------------------------------------------------- */
+
+function renderTasks() {
+  const isAdmin = state.user.role === 'admin';
+  const rows = state.tasks;
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('orgUnit')) + '</div>' +
+        '<h1>' + esc(t('navTasks')) + '</h1><p>' + esc(t('tasksSub')) + '</p></div>' +
+      (isAdmin ? '<div class="view-actions"><button type="button" class="btn" onclick="taskDialog()">' +
+        icon('plus', 'nav-ico') + '<span>' + esc(t('newTask')) + '</span></button></div>' : '') +
+    '</div>' +
+    '<div class="panel">' +
+      (rows.length
+        ? '<div class="table-wrap"><table><thead><tr>' +
+            '<th>' + esc(t('title')) + '</th>' +
+            '<th>' + esc(t('audience')) + '</th>' +
+            '<th>' + esc(t('deadline')) + '</th>' +
+            '<th>' + esc(t('priority')) + '</th>' +
+            '<th>' + esc(t('status')) + '</th>' +
+          '</tr></thead><tbody>' +
+          rows.map(x =>
+            '<tr>' +
+              '<td><div class="cell-title" style="display:block"><span>' + esc(x.title) + '</span>' +
+                (x.details ? '<div class="cell-sub">' + esc(x.details) + '</div>' : '') + '</div></td>' +
+              '<td>' + esc(audienceLabel(x.audience)) + '</td>' +
+              '<td class="muted nowrap"><span dir="ltr">' + esc(x.deadline || '—') + '</span></td>' +
+              '<td>' + priorityTag(x.priority) + '</td>' +
+              '<td><select class="select slim" onchange="updateTask(\'' + x.id + '\', this.value)" aria-label="' + esc(t('status')) + '">' +
+                ['New', 'In progress', 'Completed'].map(s =>
+                  '<option value="' + s + '"' + (x.status === s ? ' selected' : '') + '>' +
+                    esc(t(s === 'New' ? 'statusNew' : (s === 'In progress' ? 'statusProgress' : 'statusDone'))) +
+                  '</option>').join('') +
+              '</select></td>' +
+            '</tr>').join('') +
+          '</tbody></table></div>'
+        : '<div class="empty"><div class="empty-ico">' + icon('tasks') + '</div>' +
+          '<b>' + esc(t('noTasks')) + '</b><p>' + esc(t('noTasksSub')) + '</p></div>') +
+    '</div>';
+}
+
+function taskDialog() {
+  showModal(t('newTask'),
+    '<div class="form-grid">' +
+      '<div class="field full"><label for="tTitle">' + esc(t('title')) + '</label><input class="input" id="tTitle"></div>' +
+      '<div class="field full"><label for="tDetails">' + esc(t('details')) + '</label><textarea class="textarea" id="tDetails"></textarea></div>' +
+      '<div class="field"><label for="tAudience">' + esc(t('audience')) + '</label>' +
+        '<select class="select" id="tAudience"><option value="__all__">' + esc(t('allMembers')) + '</option>' +
+          MEMBERS.map(m => '<option value="' + esc(m) + '">' + esc(m) + '</option>').join('') +
+        '</select></div>' +
+      '<div class="field"><label for="tDeadline">' + esc(t('deadline')) + '</label>' +
+        '<input class="input" id="tDeadline" type="date"></div>' +
+      '<div class="field"><label for="tPriority">' + esc(t('priority')) + '</label>' +
+        '<select class="select" id="tPriority">' +
+          '<option value="normal">' + esc(t('normal')) + '</option>' +
+          '<option value="high">' + esc(t('high')) + '</option>' +
+          '<option value="low">' + esc(t('low')) + '</option>' +
+        '</select></div>' +
+    '</div>' +
+    dialogFooter('saveTask()'));
+}
+
+function saveTask() {
+  const title = (($('#tTitle') || {}).value || '').trim();
+  if (!title) {
+    toast(t('enterTitle'), true);
+    return;
+  }
+  state.tasks.unshift({
+    id: makeId(),
+    title: title,
+    details: (($('#tDetails') || {}).value || '').trim(),
+    audience: ($('#tAudience') || {}).value || '__all__',
+    deadline: ($('#tDeadline') || {}).value || '',
+    priority: ($('#tPriority') || {}).value || 'normal',
+    status: 'New'
+  });
+  persist();
+  logActivity('actCreateTask', title);
+  closeModal();
+  renderPage();
+}
+
+function updateTask(id, status) {
+  const task = state.tasks.find(x => x.id === id);
+  if (!task) return;
+  task.status = status;
+  persist();
+  logActivity('actUpdateTask', task.title + ' → ' + status);
+  toast(t('statusUpdated'));
+}
+
+/* 12. Activity log -------------------------------------------------------- */
+
+function activityTable(entries, compact) {
+  if (!entries.length) {
+    return '<div class="empty"><div class="empty-ico">' + icon('activity') + '</div>' +
+      '<b>' + esc(t('noActivityYet')) + '</b><p>' + esc(t('noActivityYetSub')) + '</p></div>';
+  }
+  return '<div class="table-wrap"><table><thead><tr>' +
+    '<th>' + esc(t('action')) + '</th>' +
+    (compact ? '' : '<th>' + esc(t('details')) + '</th>') +
+    '<th>' + esc(t('user')) + '</th>' +
+    '<th>' + esc(t('when')) + '</th>' +
+  '</tr></thead><tbody>' +
+  entries.map(a =>
+    '<tr>' +
+      '<td><span class="tag navy">' + esc(activityLabel(a)) + '</span></td>' +
+      (compact ? '' : '<td>' + esc(a.detail || '') + '</td>') +
+      '<td>' + esc(actorName(a)) + '</td>' +
+      '<td class="muted nowrap"><span dir="ltr">' + esc(a.date || '') + '</span></td>' +
+    '</tr>').join('') +
+  '</tbody></table></div>';
+}
+
+function renderActivity() {
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('orgUnit')) + '</div>' +
+        '<h1>' + esc(t('navActivity')) + '</h1><p>' + esc(t('activitySub')) + '</p></div>' +
+    '</div>' +
+    '<div class="panel">' + activityTable(state.activity) + '</div>';
+}
+
+/* 13. User management ----------------------------------------------------- */
+
+function renderUsers() {
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('orgUnit')) + '</div>' +
+        '<h1>' + esc(t('navUsers')) + '</h1><p>' + esc(t('usersSub')) + '</p></div>' +
+      '<div class="view-actions"><button type="button" class="btn" onclick="userDialog()">' +
+        icon('plus', 'nav-ico') + '<span>' + esc(t('addUser')) + '</span></button></div>' +
+    '</div>' +
+    '<div class="panel"><div class="table-wrap"><table><thead><tr>' +
+      '<th>' + esc(t('name')) + '</th>' +
+      '<th>' + esc(t('email')) + '</th>' +
+      '<th>' + esc(t('role')) + '</th>' +
+      '<th>' + esc(t('status')) + '</th>' +
+      '<th>' + esc(t('actions')) + '</th>' +
+    '</tr></thead><tbody>' +
+      '<tr><td>' + esc(t('adminName')) + '</td><td dir="ltr">admin@eha.local</td>' +
+        '<td>' + esc(t('roleAdmin')) + '</td>' +
+        '<td><span class="tag">' + esc(t('active')) + '</span></td>' +
+        '<td class="muted">' + esc(t('protectedAccount')) + '</td></tr>' +
+      state.users.map((u, i) =>
+        '<tr><td>' + esc(u.name) + '</td><td dir="ltr">' + esc(u.email) + '</td>' +
+          '<td>' + esc(u.role) + '</td>' +
+          '<td>' + (u.active
+            ? '<span class="tag">' + esc(t('active')) + '</span>'
+            : '<span class="tag gold">' + esc(t('pending')) + '</span>') + '</td>' +
+          '<td><button type="button" class="btn ghost sm" onclick="toggleUser(' + i + ')">' +
+            esc(u.active ? t('suspend') : t('restore')) + '</button></td></tr>').join('') +
+    '</tbody></table></div></div>';
+}
+
+function userDialog() {
+  showModal(t('addUser'),
+    '<div class="form-grid">' +
+      '<div class="field"><label for="uName">' + esc(t('name')) + '</label><input class="input" id="uName"></div>' +
+      '<div class="field"><label for="uEmail">' + esc(t('email')) + '</label><input class="input" id="uEmail" type="email" dir="ltr"></div>' +
+      '<div class="field"><label for="uRole">' + esc(t('role')) + '</label>' +
+        '<select class="select" id="uRole">' +
+          '<option value="Member">' + esc(t('member')) + '</option>' +
+          '<option value="Manager">' + esc(t('manager')) + '</option>' +
+        '</select></div>' +
+    '</div>' +
+    dialogFooter('saveUser()'));
+}
+
+function saveUser() {
+  const name = (($('#uName') || {}).value || '').trim();
+  const email = (($('#uEmail') || {}).value || '').trim();
+  if (!name || email.indexOf('@') < 1) {
+    toast(t('enterNameEmail'), true);
+    return;
+  }
+  state.users.push({
+    name: name,
+    email: email,
+    role: ($('#uRole') || {}).value || 'Member',
+    active: false
+  });
+  persist();
+  logActivity('actCreateUser', email);
+  closeModal();
+  renderPage();
+}
+
+function toggleUser(index) {
+  const user = state.users[index];
+  if (!user) return;
+  user.active = !user.active;
+  persist();
+  logActivity(user.active ? 'actActivateUser' : 'actSuspendUser', user.email);
+  renderPage();
+}
+
+/* 14. Settings ------------------------------------------------------------ */
+
+function renderSettings() {
+  return '<div class="view-head">' +
+      '<div><div class="eyebrow">' + esc(t('orgUnit')) + '</div>' +
+        '<h1>' + esc(t('navSettings')) + '</h1><p>' + esc(t('settingsSub')) + '</p></div>' +
+    '</div>' +
+    '<div class="stack">' +
+      '<div class="panel"><div class="panel-head"><h3>' + esc(t('envTitle')) + '</h3>' +
+        '<span class="tag gold">' + esc(t('prototypeBadge')) + '</span></div>' +
+        '<div class="panel-body">' +
+          '<dl class="kv">' +
+            '<dt>' + esc(t('orgLabel')) + '</dt><dd>' + esc(t('orgName')) + ' — ' + esc(t('orgUnit')) + '</dd>' +
+            '<dt>' + esc(t('storageLabel')) + '</dt><dd>' + esc(t('storageValue')) + '</dd>' +
+            '<dt>' + esc(t('logoLabel')) + '</dt>' +
+              '<dd><span class="status-line"><span class="status-dot" id="logoStatusDot"></span>' +
+              '<span id="logoStatusText">' + esc(t('checking')) + '</span></span>' +
+              '<div class="muted" style="margin-top:6px;font-size:12px"><span class="code-inline">assets/eha-logo.jpg</span></div></dd>' +
+            '<dt>' + esc(t('languageLabel')) + '</dt><dd>' + (state.lang === 'ar' ? 'العربية (RTL)' : 'English (LTR)') + '</dd>' +
+            '<dt>' + esc(t('versionLabel')) + '</dt><dd>' + APP_VERSION + '</dd>' +
+          '</dl>' +
+          '<div style="margin-top:18px;display:flex;gap:9px;flex-wrap:wrap">' +
+            '<button type="button" class="btn secondary" onclick="resetDemo()">' + esc(t('reset')) + '</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="panel"><div class="panel-head"><h3>' + esc(t('limitationsTitle')) + '</h3></div>' +
+        '<div class="panel-body"><ul class="list">' +
+          t('limitations').map(item => '<li>' + esc(item) + '</li>').join('') +
+        '</ul></div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="footer-note">' + esc(t('prototypeNote')) + '</div>';
+}
+
+function probeLogo() {
+  const text = $('#logoStatusText');
+  const dot = $('#logoStatusDot');
+  if (!text) return;
+  const show = (key, tone) => {
+    text.textContent = t(key);
+    if (dot) dot.className = 'status-dot ' + tone;
+  };
+  const probe = new Image();
+  probe.onload = () => show('logoLoaded', 'ok');
+  probe.onerror = () => {
+    logoFileBroken = true;
+    const embedded = new Image();
+    embedded.onload = () => show('logoEmbedded', 'warn');
+    embedded.onerror = () => show('logoMissing', 'warn');
+    embedded.src = LOGO_DATA_URI;
+  };
+  probe.src = LOGO_SRC;
+}
+
+function resetDemo() {
+  if (!confirm(t('resetConfirm'))) return;
+  try {
+    localStorage.removeItem(DB_KEY);
+  } catch (err) {
+    console.warn('Could not clear demo data.', err);
+  }
+  state.files = [];
+  state.users = [];
+  state.announcements = [];
+  state.tasks = [];
+  state.activity = [];
+  state.favorites = [];
+  toast(t('resetDone'));
+  renderApp();
+}
+
+/* 15. Dialogs, uploads and file actions ----------------------------------- */
+
+function showModal(title, bodyHtml) {
+  $('#modalTitle').textContent = title;
+  const close = $('#modalClose');
+  if (close) close.setAttribute('aria-label', t('close'));
+  $('#modalBody').innerHTML = bodyHtml;
+  $('#modal').classList.add('show');
+  const first = $('#modalBody input, #modalBody textarea, #modalBody select');
+  if (first) setTimeout(() => first.focus(), 40);
+}
+
+function closeModal() {
+  $('#modal').classList.remove('show');
+  $('#modalBody').innerHTML = '';
+}
+
+function dialogFooter(saveCall) {
+  return '<div class="dialog-foot">' +
+    '<button type="button" class="btn secondary" onclick="closeModal()">' + esc(t('cancel')) + '</button>' +
+    '<button type="button" class="btn" onclick="' + saveCall + '">' + esc(t('save')) + '</button>' +
+  '</div>';
+}
+
+function makeId() {
+  if (window.crypto && typeof window.crypto.randomUUID === 'function') return window.crypto.randomUUID();
+  return 'id-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+}
+
+function uploadDialog() {
+  const folderId = state.activeSub || state.folder;
+  if (!folderId) {
+    toast(t('chooseFolderFirst'), true);
+    return;
+  }
+  showModal(t('uploadTitle'),
+    '<div class="field"><label for="uploadFiles">' + esc(t('selectFiles')) + '</label>' +
+      '<input class="input" type="file" id="uploadFiles" multiple></div>' +
+    '<p class="muted" style="margin-top:10px;font-size:12px">' + esc(t('uploadHint')) + '</p>' +
+    '<div class="dialog-foot">' +
+      '<button type="button" class="btn secondary" onclick="closeModal()">' + esc(t('cancel')) + '</button>' +
+      '<button type="button" class="btn" onclick="saveUploads()">' + esc(t('upload')) + '</button>' +
+    '</div>');
+}
+
+function detectType(fileName) {
+  const ext = String(fileName).split('.').pop().toUpperCase();
+  if (ext === 'PDF') return 'PDF';
+  if (ext === 'DOC' || ext === 'DOCX') return 'DOCX';
+  if (ext === 'XLS' || ext === 'XLSX' || ext === 'CSV') return 'XLSX';
+  if (['PNG', 'JPG', 'JPEG', 'GIF', 'WEBP', 'SVG', 'BMP', 'TIFF'].indexOf(ext) !== -1) return 'Image';
+  return 'Other';
+}
+
+function saveUploads() {
+  const input = $('#uploadFiles');
+  const folderId = state.activeSub || state.folder;
+  if (!input || !input.files || !input.files.length) {
+    toast(t('selectAtLeastOne'), true);
+    return;
+  }
+  if (!folderId) {
+    toast(t('chooseFolderFirst'), true);
+    return;
+  }
+  const files = Array.prototype.slice.call(input.files);
+  const label = folderLabel(folderId);
+  let added = 0;
+
+  files.forEach(file => {
+    if (file.size > 2 * 1024 * 1024) toast(file.name + ' ' + t('largeFile'), true);
+    const reader = new FileReader();
+    reader.onload = () => {
+      state.files.unshift({
+        id: makeId(),
+        name: file.name,
+        folder: folderId,
+        folderLabel: label,
+        owner: currentUserName(),
+        ownerEmail: state.user.email,
+        date: nowStamp(),
+        type: detectType(file.name),
+        data: reader.result,
+        star: false
+      });
+      added += 1;
+      if (added === files.length) {
+        const saved = persist();
+        logActivity('actUpload', files.map(f => f.name).join(', '));
+        closeModal();
+        if (saved) toast(t('filesAdded'));
+        renderPage();
+      }
+    };
+    reader.onerror = () => toast('Could not read ' + file.name, true);
+    reader.readAsDataURL(file);
+  });
+}
+
+function findFile(id) {
+  return state.files.find(f => f.id === id);
+}
+
+function downloadFile(id) {
+  const file = findFile(id);
+  if (!file) return;
+  const link = document.createElement('a');
+  link.href = file.data;
+  link.download = file.name;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  logActivity('actDownload', file.name);
+}
+
+function deleteFile(id) {
+  const file = findFile(id);
+  if (!file) return;
+  if (state.user.role !== 'admin' && file.ownerEmail !== state.user.email) {
+    toast(t('deleteBlocked'), true);
+    logActivity('actBlockedDelete', file.name);
+    return;
+  }
+  if (!confirm(t('deleteConfirm'))) return;
+  state.files = state.files.filter(f => f.id !== id);
+  persist();
+  logActivity('actDelete', file.name);
+  renderPage();
+}
+
+function toggleStar(id) {
+  const file = findFile(id);
+  if (!file) return;
+  file.star = !file.star;
+  persist();
+  toast(file.star ? t('starredAdded') : t('starredRemoved'));
+  renderPage();
+}
+
+
+/* Embedded copy of assets/eha-logo.jpg — the identical JPEG bytes, base64 encoded.
+   It is used only when the relative file cannot be loaded (for example when
+   index.html is opened on its own, without the assets folder). The relative
+   file stays the primary source. */
+const LOGO_DATA_URI = 'data:image/jpeg;base64,' +
+  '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' +
+  'cH1ePbxbe7fce4AAAAAAAAAAAAAAAAAAAAAAAAAAAAD4dIzbVwmaT2PYyH2AApNptZa7py+9osZdnT4EfIDcn2eTwVNtrZ38' +
+  'Xc7cPzSQnDtEasZZpBi8G+xjF27+I2+n6UcNwyKO15mSS5/MaSV2lsamarXWleQs2mJSXEFGhWryijm86rl4FfZ6lwq89hWj' +
+  'GtUc30a1VyDS+vUzrJW2j5kzHdlfac5eNWyyL95IAutget+GZ9gpZhXXEaJVtERTfanSbOI55oc36GKSdobKsbzXWXHr/s4u' +
+  'TL3P4sgvalVbCnGXyT9VfGnr023HY6U9gsrF60tNZXDhImOm5GqaeYZJZ3PfxLNPP4ELjYTpxi2nNYmvwyliVMYuau5RspR7' +
+  'bbmfUzAEH3nZss8u1Gw/VGJatYflDUVhd5Hjs94lx8kESiR+ZcxZkAAGnyjFqfNKSXSZRXsWlXLTwvR3i3SovlzI/eXMV/1B' +
+  '7I+Aw8XmPaZab0M3JE7ezM2c2UTB+u+zxCzAACuWjWlWoWP5LGtsxbxGopUxjbTRVdWgzjrL6pofPdX5ixoAAAAAAAAAAAAA' +
+  'AAAA0mWYhSZ1SSKTLK5q0q5H9LHcNREr5pMjL8R7Y1jVVh9HCo8bhor6qC2TUaOgzMm0l5bmZmfzG1AAchqZqPS6U4fOyfKH' +
+  'VNwYhERIQW6nFnyShJepiMez7rhl2tEuys52Fqo8OUW9ZOce8bu3Utj+t8SG47TWjcrWzTZ+iqZSYtkw8mRF7w9kLWX2VCEs' +
+  'd7SmaaQ4dGxLP9LbVGQ17CY1a5Ab3iy9uSTP7gAkDUV/C9NNd6HLcp1CvK6wtkJjMUKFm5FX9glGgi8CefX1Fkh+YkRjPsP1' +
+  'WrdZde8JsbislOmrgIyWuD5N7t+4vqkO7g5HmPbS1RS1RzpOIYDjElD5klzhkmf2VmX3z/AiAH6AAPGMx7NHbZNxx7gSRcbi' +
+  't1K95n6j2AAAAAAAAAAAAAAAAAEXa7aX3OquIFV4zlc7FbBh0n2nY6jSh1RdEubeLh+Arxj3aL1G0Cs42OdpSlfm0xqJqNkc' +
+  'Zri4tvXh5L/IwBdgajJsnqMOpZVzk09mtrYqeJ195WxF/ifuHD3HaD08p9P3M3VkkOVSEWzZsOkpxxzbcmiR14/cK/YvgeWd' +
+  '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';
+
+/* 16. Startup ------------------------------------------------------------- */
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    closeModal();
+    closeSidebar();
+  }
+});
+
+loadState();
+renderLogin();
+</script>
+</body>
+</html>
